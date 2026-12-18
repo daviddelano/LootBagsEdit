@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "hbm:block_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:block_titanium",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_desh",
+      "required": false
+    },
+    {
+      "id": "hbm:circuit_advanced",
+      "required": false
+    }
+  ]
+}

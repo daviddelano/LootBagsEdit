@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 4,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/hbm",
+          "expand": true
+        }
+      ]
+    },
+    {
+      "rolls": 4,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/ae2",
+          "expand": true
+        }
+      ]
+    },
+    {
+      "rolls": 4,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/powah",
+          "expand": true
+        }
+      ]
+    }
+  ]
+}

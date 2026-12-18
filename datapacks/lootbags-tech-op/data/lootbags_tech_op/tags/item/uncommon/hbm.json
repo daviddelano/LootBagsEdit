@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "hbm:ingot_tungsten",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_desh",
+      "required": false
+    },
+    {
+      "id": "hbm:plate_titanium",
+      "required": false
+    },
+    {
+      "id": "hbm:circuit_basic",
+      "required": false
+    }
+  ]
+}

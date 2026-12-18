@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "powah:uraninite",
+      "required": false
+    },
+    {
+      "id": "powah:steel_energized",
+      "required": false
+    },
+    {
+      "id": "powah:capacitor_basic",
+      "required": false
+    },
+    {
+      "id": "powah:energy_cable_basic",
+      "required": false
+    }
+  ]
+}

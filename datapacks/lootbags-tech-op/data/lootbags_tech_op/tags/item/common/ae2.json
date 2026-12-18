@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "ae2:certus_quartz_crystal",
+      "required": false
+    },
+    {
+      "id": "ae2:fluix_crystal",
+      "required": false
+    },
+    {
+      "id": "ae2:quartz_glass",
+      "required": false
+    },
+    {
+      "id": "ae2:silicon",
+      "required": false
+    }
+  ]
+}

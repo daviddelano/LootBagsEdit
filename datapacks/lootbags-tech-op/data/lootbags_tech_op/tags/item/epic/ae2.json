@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "ae2:controller",
+      "required": false
+    },
+    {
+      "id": "ae2:drive",
+      "required": false
+    },
+    {
+      "id": "ae2:crafting_terminal",
+      "required": false
+    },
+    {
+      "id": "ae2:interface",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Overpowered NTM Next, AE2 and Powah rewards for Mob Loot Bags",
+    "min_format": [
+      107,
+      1
+    ],
+    "max_format": [
+      107,
+      1
+    ]
+  }
+}

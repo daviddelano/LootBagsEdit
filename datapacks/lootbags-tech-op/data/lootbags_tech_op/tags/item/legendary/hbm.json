@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "hbm:machine_chemical_factory",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_arc_furnace",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_assembly_factory",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_turbine",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "hbm:circuit_controller_quantum",
+      "required": false
+    },
+    {
+      "id": "hbm:circuit_chip_quantum",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_chemical_factory",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_arc_furnace",
+      "required": false
+    }
+  ]
+}

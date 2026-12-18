@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "hbm:ingot_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_titanium",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_red_copper",
+      "required": false
+    },
+    {
+      "id": "hbm:plate_steel",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "powah:crystal_blazing",
+      "required": false
+    },
+    {
+      "id": "powah:capacitor_hardened",
+      "required": false
+    },
+    {
+      "id": "powah:capacitor_blazing",
+      "required": false
+    },
+    {
+      "id": "powah:energy_cable_blazing",
+      "required": false
+    }
+  ]
+}
