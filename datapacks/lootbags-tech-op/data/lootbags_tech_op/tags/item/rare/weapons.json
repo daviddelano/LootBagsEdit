@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "hbm:gun_heavy_revolver",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_carbine",
+      "required": false
+    }
+  ]
+}

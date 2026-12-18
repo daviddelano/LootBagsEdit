@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "hbm:ammo_standard_g12_slug",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_r762_ap",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_capacitor",
+      "required": false
+    }
+  ]
+}

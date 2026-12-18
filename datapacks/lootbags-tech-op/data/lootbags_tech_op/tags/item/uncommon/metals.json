@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "hbm:ingot_beryllium",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_niobium",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_zirconium",
+      "required": false
+    }
+  ]
+}

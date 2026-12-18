@@ -2,92 +2,135 @@
   "type": "minecraft:chest",
   "pools": [
     {
-      "rolls": 3,
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 4
+      },
       "entries": [
         {
           "type": "minecraft:tag",
           "name": "lootbags_tech_op:rare/hbm",
           "expand": true,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 6,
-                "max": 12
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "rolls": 3,
-      "entries": [
+          "weight": 2
+        },
         {
           "type": "minecraft:tag",
           "name": "lootbags_tech_op:rare/ae2",
           "expand": true,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 6,
-                "max": 12
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "rolls": 3,
-      "entries": [
+          "weight": 2
+        },
         {
           "type": "minecraft:tag",
           "name": "lootbags_tech_op:rare/powah",
           "expand": true,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 6,
-                "max": 12
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
+          "weight": 2
+        },
         {
           "type": "minecraft:tag",
           "name": "lootbags_tech_op:rare/ae2_storage_cell",
-          "expand": true
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
+          "expand": true,
+          "weight": 3
+        },
         {
           "type": "minecraft:tag",
           "name": "lootbags_tech_op:rare/powah_crystal",
           "expand": true,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 10,
-                "max": 20
-              }
+          "weight": 4
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:rare/weapons",
+          "weight": 1,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:rare/ammo",
+          "weight": 2,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:rare/machines",
+          "weight": 2,
+          "expand": true
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 20
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:rare/hbm"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 6,
+              "max": 12
             }
-          ]
+          }
+        },
+        {
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:rare/ae2"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 6,
+              "max": 12
+            }
+          }
+        },
+        {
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:rare/powah"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 6,
+              "max": 12
+            }
+          }
+        },
+        {
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:rare/powah_crystal"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 10,
+              "max": 20
+            }
+          }
+        },
+        {
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:rare/ammo"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 4,
+              "max": 12
+            }
+          }
         }
       ]
     }

@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "hbm:gun_autoshotgun",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_bolter",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_amat",
+      "required": false
+    }
+  ]
+}

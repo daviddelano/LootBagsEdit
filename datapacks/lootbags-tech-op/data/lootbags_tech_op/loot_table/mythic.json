@@ -2,161 +2,168 @@
   "type": "minecraft:chest",
   "pools": [
     {
-      "rolls": 4,
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 4,
+        "max": 9
+      },
       "entries": [
         {
           "type": "minecraft:tag",
           "name": "lootbags_tech_op:mythic/hbm",
-          "expand": true
-        }
-      ]
-    },
-    {
-      "rolls": 4,
-      "entries": [
+          "expand": true,
+          "weight": 2
+        },
         {
           "type": "minecraft:tag",
           "name": "lootbags_tech_op:mythic/ae2",
-          "expand": true
-        }
-      ]
-    },
-    {
-      "rolls": 4,
-      "entries": [
+          "expand": true,
+          "weight": 2
+        },
         {
           "type": "minecraft:tag",
           "name": "lootbags_tech_op:mythic/powah",
-          "expand": true
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
+          "expand": true,
+          "weight": 2
+        },
         {
           "type": "minecraft:tag",
           "name": "lootbags_tech_op:mythic/ae2_storage_cell",
-          "expand": true
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
+          "expand": true,
+          "weight": 3
+        },
         {
           "type": "minecraft:tag",
           "name": "lootbags_tech_op:mythic/powah_crystal",
           "expand": true,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 8,
-                "max": 16
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:enchanted_book",
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "minecraft:stored_enchantments": {
-                  "minecraft:fortune": 10
-                }
-              }
-            }
-          ]
+          "weight": 4
         },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:enchanted_book",
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "minecraft:stored_enchantments": {
-                  "minecraft:looting": 10
-                }
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:enchanted_book",
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "minecraft:stored_enchantments": {
-                  "minecraft:efficiency": 10
-                }
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:enchanted_book",
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "minecraft:stored_enchantments": {
-                  "minecraft:unbreaking": 10
-                }
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:enchanted_book",
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "minecraft:stored_enchantments": {
-                  "minecraft:sharpness": 10
-                }
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:enchanted_book",
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "minecraft:stored_enchantments": {
-                  "minecraft:power": 10
-                }
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
         {
           "type": "minecraft:tag",
           "name": "lootbags_tech_op:mythic/schrabidium_nuggets",
           "expand": true,
+          "weight": 3
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/schrabidium_ingots",
+          "expand": true,
+          "weight": 2
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/euphemium_nuggets",
+          "expand": true,
+          "weight": 1
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/weapons",
+          "weight": 1,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/ammo",
+          "weight": 2,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/isotopes",
+          "weight": 2,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/ordnance_parts",
+          "weight": 1,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/machines",
+          "weight": 1,
+          "expand": true
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_pickaxe",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:fortune": 10,
+                "minecraft:efficiency": 10,
+                "minecraft:unbreaking": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_sword",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:looting": 10,
+                "minecraft:sharpness": 10,
+                "minecraft:unbreaking": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_axe",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:efficiency": 10,
+                "minecraft:sharpness": 10,
+                "minecraft:unbreaking": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_shovel",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:fortune": 10,
+                "minecraft:efficiency": 10,
+                "minecraft:unbreaking": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:power": 10,
+                "minecraft:unbreaking": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "weight": 8,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -167,16 +174,11 @@
               }
             }
           ]
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
+        },
         {
-          "type": "minecraft:tag",
-          "name": "lootbags_tech_op:mythic/schrabidium_ingots",
-          "expand": true,
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_ingot",
+          "weight": 5,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -184,35 +186,125 @@
                 "type": "minecraft:uniform",
                 "min": 1,
                 "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:enchanted_golden_apple",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:emerald",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 6,
+                "max": 18
               }
             }
           ]
         }
       ],
-      "conditions": [
+      "functions": [
         {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:tag",
-          "name": "lootbags_tech_op:mythic/euphemium_nuggets",
-          "expand": true,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 3
-              }
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:mythic/powah_crystal"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 8,
+              "max": 16
             }
-          ]
+          }
+        },
+        {
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:mythic/schrabidium_nuggets"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 4,
+              "max": 12
+            }
+          }
+        },
+        {
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:mythic/schrabidium_ingots"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 3
+            }
+          }
+        },
+        {
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:mythic/euphemium_nuggets"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 3
+            }
+          }
+        },
+        {
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:mythic/ammo"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 4,
+              "max": 12
+            }
+          }
+        },
+        {
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:mythic/isotopes"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 4
+            }
+          }
         }
       ]
     }

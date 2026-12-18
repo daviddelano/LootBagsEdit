@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "hbm:ingot_lead",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_cobalt",
+      "required": false
+    }
+  ]
+}

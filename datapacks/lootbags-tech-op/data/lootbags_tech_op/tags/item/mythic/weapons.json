@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "hbm:gun_coilgun",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_minigun",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_tau",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_tesla_cannon",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_lasrifle",
+      "required": false
+    }
+  ]
+}

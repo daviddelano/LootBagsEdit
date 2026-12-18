@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "hbm:nugget_u238",
+      "required": false
+    },
+    {
+      "id": "hbm:nugget_th232",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_co60",
+      "required": false
+    }
+  ]
+}

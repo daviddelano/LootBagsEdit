@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "hbm:machine_rotary_furnace",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_missile_assembly",
+      "required": false
+    }
+  ]
+}

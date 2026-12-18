@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "hbm:gun_spas12",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_g3",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_laser_pistol",
+      "required": false
+    }
+  ]
+}

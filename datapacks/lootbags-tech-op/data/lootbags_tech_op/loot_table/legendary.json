@@ -2,151 +2,187 @@
   "type": "minecraft:chest",
   "pools": [
     {
-      "rolls": 3,
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 5
+      },
       "entries": [
         {
           "type": "minecraft:tag",
           "name": "lootbags_tech_op:legendary/hbm",
-          "expand": true
-        }
-      ]
-    },
-    {
-      "rolls": 3,
-      "entries": [
+          "expand": true,
+          "weight": 2
+        },
         {
           "type": "minecraft:tag",
           "name": "lootbags_tech_op:legendary/ae2",
-          "expand": true
-        }
-      ]
-    },
-    {
-      "rolls": 3,
-      "entries": [
+          "expand": true,
+          "weight": 2
+        },
         {
           "type": "minecraft:tag",
           "name": "lootbags_tech_op:legendary/powah",
-          "expand": true
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
+          "expand": true,
+          "weight": 2
+        },
         {
           "type": "minecraft:tag",
           "name": "lootbags_tech_op:legendary/ae2_storage_cell",
-          "expand": true
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
+          "expand": true,
+          "weight": 3
+        },
         {
           "type": "minecraft:tag",
           "name": "lootbags_tech_op:legendary/powah_crystal",
           "expand": true,
+          "weight": 4
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:legendary/weapons",
+          "weight": 1,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:legendary/ammo",
+          "weight": 2,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:legendary/isotopes",
+          "weight": 2,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:legendary/machines",
+          "weight": 1,
+          "expand": true
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_pickaxe",
+          "weight": 2,
           "functions": [
             {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 4,
-                "max": 8
+              "function": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:fortune": 5,
+                "minecraft:efficiency": 5,
+                "minecraft:unbreaking": 5
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_sword",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:looting": 5,
+                "minecraft:sharpness": 5,
+                "minecraft:unbreaking": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_axe",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:efficiency": 5,
+                "minecraft:sharpness": 5,
+                "minecraft:unbreaking": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_shovel",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:fortune": 5,
+                "minecraft:efficiency": 5,
+                "minecraft:unbreaking": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:power": 5,
+                "minecraft:unbreaking": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 20
         }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
+      ],
+      "functions": [
         {
-          "type": "minecraft:item",
-          "name": "minecraft:enchanted_book",
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "minecraft:stored_enchantments": {
-                  "minecraft:fortune": 5
-                }
-              }
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:legendary/powah_crystal"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 4,
+              "max": 8
             }
-          ]
+          }
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:enchanted_book",
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "minecraft:stored_enchantments": {
-                  "minecraft:looting": 5
-                }
-              }
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:legendary/ammo"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 4,
+              "max": 16
             }
-          ]
+          }
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:enchanted_book",
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "minecraft:stored_enchantments": {
-                  "minecraft:efficiency": 5
-                }
-              }
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:legendary/isotopes"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 4
             }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:enchanted_book",
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "minecraft:stored_enchantments": {
-                  "minecraft:unbreaking": 5
-                }
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:enchanted_book",
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "minecraft:stored_enchantments": {
-                  "minecraft:sharpness": 5
-                }
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:enchanted_book",
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "minecraft:stored_enchantments": {
-                  "minecraft:power": 5
-                }
-              }
-            }
-          ]
+          }
         }
       ]
     }

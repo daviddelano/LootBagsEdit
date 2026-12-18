@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "hbm:assembly_nuke",
+      "required": false
+    },
+    {
+      "id": "hbm:mp_fuselage_10_15_balefire",
+      "required": false
+    },
+    {
+      "id": "hbm:warhead_generic_large",
+      "required": false
+    }
+  ]
+}

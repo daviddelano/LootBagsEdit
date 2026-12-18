@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "hbm:machine_blast_furnace",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_refinery",
+      "required": false
+    }
+  ]
+}

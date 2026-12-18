@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "hbm:ammo_standard_b75",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g12_explosive",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_bmg50_fmj",
+      "required": false
+    }
+  ]
+}

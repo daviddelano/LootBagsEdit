@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "hbm:ammo_standard_coil_tungsten",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_r762_he",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_capacitor_overcharge",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_tau_uranium",
+      "required": false
+    }
+  ]
+}

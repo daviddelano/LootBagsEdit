@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "hbm:machine_press",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_shredder",
+      "required": false
+    }
+  ]
+}

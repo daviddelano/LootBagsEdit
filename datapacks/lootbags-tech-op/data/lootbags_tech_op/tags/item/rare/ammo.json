@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "hbm:ammo_standard_m44_fmj",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_r762_fmj",
+      "required": false
+    }
+  ]
+}
