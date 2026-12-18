@@ -1,14 +1,6 @@
 {
   "values": [
     {
-      "id": "powah:crystal_niotic",
-      "required": false
-    },
-    {
-      "id": "powah:crystal_spirited",
-      "required": false
-    },
-    {
       "id": "powah:capacitor_niotic",
       "required": false
     },

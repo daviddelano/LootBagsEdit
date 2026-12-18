@@ -1,10 +1,6 @@
 {
   "values": [
     {
-      "id": "hbm:ingot_steel",
-      "required": false
-    },
-    {
       "id": "hbm:ingot_titanium",
       "required": false
     },
@@ -14,6 +10,26 @@
     },
     {
       "id": "hbm:plate_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_aluminium",
+      "required": false
+    },
+    {
+      "id": "hbm:wire_fine_copper",
+      "required": false
+    },
+    {
+      "id": "hbm:wire_fine_aluminum",
+      "required": false
+    },
+    {
+      "id": "hbm:wire_fine_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:circuit_analog",
       "required": false
     }
   ]

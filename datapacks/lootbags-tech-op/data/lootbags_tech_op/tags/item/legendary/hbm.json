@@ -15,6 +15,18 @@
     {
       "id": "hbm:machine_turbine",
       "required": false
+    },
+    {
+      "id": "hbm:wire_dense_bscco",
+      "required": false
+    },
+    {
+      "id": "hbm:wire_dense_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:circuit_chip_bismoid",
+      "required": false
     }
   ]
 }

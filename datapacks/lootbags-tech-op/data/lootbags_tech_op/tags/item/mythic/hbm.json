@@ -15,6 +15,14 @@
     {
       "id": "hbm:machine_arc_furnace",
       "required": false
+    },
+    {
+      "id": "hbm:wire_dense_dineutronium",
+      "required": false
+    },
+    {
+      "id": "hbm:circuit_quantum",
+      "required": false
     }
   ]
 }

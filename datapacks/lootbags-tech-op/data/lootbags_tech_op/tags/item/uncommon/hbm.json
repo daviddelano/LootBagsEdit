@@ -15,6 +15,26 @@
     {
       "id": "hbm:circuit_basic",
       "required": false
+    },
+    {
+      "id": "hbm:wire_fine_gold",
+      "required": false
+    },
+    {
+      "id": "hbm:wire_fine_mingrade",
+      "required": false
+    },
+    {
+      "id": "hbm:wire_dense_copper",
+      "required": false
+    },
+    {
+      "id": "hbm:circuit_silicon",
+      "required": false
+    },
+    {
+      "id": "hbm:circuit_chip",
+      "required": false
     }
   ]
 }

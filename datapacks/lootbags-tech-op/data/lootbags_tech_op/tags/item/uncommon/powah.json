@@ -1,10 +1,6 @@
 {
   "values": [
     {
-      "id": "powah:crystal_blazing",
-      "required": false
-    },
-    {
       "id": "powah:capacitor_hardened",
       "required": false
     },

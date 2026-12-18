@@ -15,6 +15,22 @@
     {
       "id": "hbm:circuit_advanced",
       "required": false
+    },
+    {
+      "id": "hbm:wire_dense_gold",
+      "required": false
+    },
+    {
+      "id": "hbm:wire_dense_titanium",
+      "required": false
+    },
+    {
+      "id": "hbm:wire_dense_tungsten",
+      "required": false
+    },
+    {
+      "id": "hbm:circuit_controller",
+      "required": false
     }
   ]
 }

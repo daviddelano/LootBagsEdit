@@ -2,14 +2,16 @@
 
 For Minecraft 26.2 on NeoForge with Mob Loot Bags 2.0. The datapack gives each available tech mod its own rolls on top of the normal bag loot, including Nether and End variants.
 
-| Bag | Bonus per installed tech mod |
-| --- | --- |
-| Common | Two rolls of 8–16 basic materials or components |
-| Uncommon | Two rolls of 12–24 upgraded materials or components |
-| Rare | Three rolls of 6–12 advanced materials or components |
-| Epic and Summoning | Three rolls of machines, network parts, or power equipment |
-| Legendary and Locked | Three rolls of high-end equipment |
-| Mythic and Hourglass | Four rolls of endgame rewards, including Nitro reactors, AE2 256k parts, and NTM quantum electronics |
+| Bag | NTM Next highlights | Guaranteed AE2 item storage cell | Guaranteed Powah crystals |
+| --- | --- | --- | --- |
+| Common | 8–16 steel ingots guaranteed, plus rolls for copper, aluminium, and steel wire or analog circuits | — | — |
+| Uncommon | 4–8 steel blocks guaranteed, plus rolls for dense copper wire, gold wire, and integrated circuits | 1k | 12–24 Blazing |
+| Rare | Steel and titanium blocks, dense gold, titanium, and tungsten wire, or military-grade circuits | 4k | 10–20 Niotic |
+| Epic and Summoning | Machines, advanced control units, and dense niobium or magnetized tungsten wire | 16k | 8–16 Spirited |
+| Legendary and Locked | High-end machines, versatile integrated circuits, and dense BSCCO or Schrabidium wire | 64k | 4–8 Nitro |
+| Mythic and Hourglass | Endgame machines, quantum electronics, and dense Dineutronium wire | 256k | 8–16 Nitro |
+
+Each installed tech mod also has its regular tier rolls. AE2 equipment such as the ME Drive and Powah equipment such as Nitro reactors still appear in those pools.
 
 The edited config makes opening instant and gives Cursed bags a 95% chance to roll Mythic loot. Newly started Hourglass bags ripen in 15–45 seconds. Locked bags use the Diamond Key.
 
