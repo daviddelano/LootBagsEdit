@@ -22,7 +22,15 @@ jobs:
           java-version: '25'
       - name: Compile and check the drop policy
         working-directory: addon
-        run: ./gradlew --no-daemon build
+        run: |
+          if ! ./gradlew --no-daemon build > "$RUNNER_TEMP/ascension-build.log" 2>&1; then
+            cat "$RUNNER_TEMP/ascension-build.log"
+            while IFS= read -r line; do
+              printf '::error title=Ascension build::%s\n' "${line//%/%25}"
+            done < <(tail -60 "$RUNNER_TEMP/ascension-build.log" | awk 'NF && count++ < 25')
+            exit 1
+          fi
+          cat "$RUNNER_TEMP/ascension-build.log"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: lootbags-ascension-neoforge-26.2
