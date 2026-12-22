@@ -1,6 +1,6 @@
 # Loot Bags Ascension
 
-A Java 25 addon for **Minecraft 26.2**, **NeoForge 26.2.0.95 or newer in the 26.2 series**, and **Mob Loot Bags 2.0**. Download the [compiled addon JAR](../downloads/lootbags-ascension-1.0.0.jar) and install it on the client and server alongside Mob Loot Bags. Install the updated Loot Bags Tech OP datapack in the world to enable the modded rewards. The addon supplies its vanilla loot tables, item art, and sounds itself.
+A Java 25 addon for **Minecraft 26.2**, **NeoForge 26.2.0.95 or newer in the 26.2 series**, and **Mob Loot Bags 2.0**. Download the [compiled addon JAR](../downloads/lootbags-ascension-1.0.1.jar) and install it on the client and server alongside Mob Loot Bags. Install the updated Loot Bags Tech OP datapack in the world to enable the modded rewards. The addon supplies its vanilla loot tables, item art, and sounds itself.
 
 | New tier | Minimum Looting | Minimum Luck | Base chance per eligible hostile kill | Enchanted gear |
 | --- | ---: | ---: | ---: | ---: |
