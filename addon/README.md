@@ -22,6 +22,6 @@ Singularity guarantees a full enchanted Netherite armor set, sword, pickaxe, and
 
 ## Build
 
-With Java 25 installed, run `./gradlew build` from the `addon` directory. The checked Gradle wrapper downloads Gradle 9.2.1. The resulting JAR is under `build/libs`. NTM Next is optional. Its native 26mm Supply Airdrop flare uses its own flare gun and parachute crate. Ascension replaces the supply-plane rolls with working machines from the NTM Next 1.0.0 registry. Weapon flares keep their native payload.
+With Java 25 installed, run `./gradlew build` from the `addon` directory. The checked Gradle wrapper downloads Gradle 9.2.1. The resulting JAR is under `build/libs`. NTM Next is optional. Its native 26mm Supply Airdrop flare uses its own flare gun and parachute crate. Ascension replaces the supply-plane rolls with working machines from the NTM Next 26.2 registry. Weapon flares keep their native payload.
 
 A build needs access to the Gradle Plugin Portal, NeoForge Maven, and Mojang’s Minecraft download services.

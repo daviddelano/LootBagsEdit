@@ -32,7 +32,7 @@ jobs:
           from zipfile import ZipFile, ZIP_DEFLATED
           with ZipFile('downloads/lootbags-ascension-1.2.0.jar') as jar:
               assert jar.testzip() is None
-              assert 'dev/lootbags/ascension/mixin/SupplyPlaneMixin.class' in jar.namelist()
+              assert 'dev/lootbags/ascension/mixin/SupplyPoolMixin.class' in jar.namelist()
               assert b'version = "1.2.0"' in jar.read('META-INF/neoforge.mods.toml')
           root = Path('datapacks/lootbags-tech-op')
           def write_zip(path):

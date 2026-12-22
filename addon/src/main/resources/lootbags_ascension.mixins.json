@@ -2,5 +2,5 @@
   "required": false,
   "package": "dev.lootbags.ascension.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": ["SupplyPlaneMixin"]
+  "mixins": ["SupplyPoolMixin"]
 }
