@@ -17,6 +17,15 @@ jobs:
         with:
           distribution: temurin
           java-version: '25'
+      - name: Build Mob Loot Bags 2.0 for the integration test
+        run: |
+          upstream="$RUNNER_TEMP/mob-loot-bags"
+          mkdir -p "$upstream"
+          curl -fsSL https://codeload.github.com/MeherBenSalem/Mob-Loot-Bags/tar.gz/093849cefd6042422ea382e4cc3875fc0ce9b441 | tar -xz -C "$upstream" --strip-components=1
+          (cd "$upstream/26.2" && bash ./gradlew --no-daemon :neoforge:jar)
+          mapfile -t jars < <(find "$upstream/26.2/neoforge/build/libs" -maxdepth 1 -name '*.jar' ! -name '*-sources.jar' ! -name '*-javadoc.jar')
+          test "${#jars[@]}" -eq 1
+          cp "${jars[0]}" addon/smoke-mob-loot-bags.jar
       - name: Load Overdrive against the upstream 0.19.2 sources
         run: |
           mkdir -p "$RUNNER_TEMP/puffish"
@@ -30,8 +39,13 @@ jobs:
           done
           sed -i 's/\${version}/0.19.2/g' addon/src/main/resources/META-INF/neoforge.mods.toml
           cp -r datapacks/lootbags-overdrive-skills/data/. addon/src/main/resources/data/
+          cp -r datapacks/lootbags-tech-op/data/. addon/src/main/resources/data/
           sed -i 's/lootbags_ascension {/puffish_skills {/' addon/build.gradle
           cat >> addon/build.gradle <<'GRADLE'
+
+          dependencies {
+              runtimeOnly files('smoke-mob-loot-bags.jar', '../downloads/lootbags-ascension-1.0.0.jar')
+          }
 
           neoForge.runs {
               overdriveSmoke {
@@ -44,11 +58,13 @@ jobs:
           set +e
           timeout 400s ./gradlew --no-daemon runOverdriveSmoke >"${RUNNER_TEMP}/overdrive.log" 2>&1
           set -e
-          matches="$(grep -A 12 -E 'Data pack .lootbags_overdrive.|Mod configuration|Failed loading|Caused by:|Missing or unsupported mandatory dependencies' "${RUNNER_TEMP}/overdrive.log" | head -50 || true)"
+          matches="$(grep -A 12 -E 'Data pack .lootbags_overdrive.|Mod configuration|Failed loading|Caused by:|Missing or unsupported mandatory dependencies|Error loading registry data|Failed to parse|Failed to load function' "${RUNNER_TEMP}/overdrive.log" | head -50 || true)"
           if test -z "$matches"; then
             matches="$(tail -35 "${RUNNER_TEMP}/overdrive.log")"
           fi
           while IFS= read -r line; do
             printf '::notice title=Overdrive smoke test::%s\n' "${line//%/%25}"
           done <<< "$matches"
-          grep -E 'Data pack .lootbags_overdrive. loaded successfully' "${RUNNER_TEMP}/overdrive.log" || exit 1
+          grep -E 'Data pack .lootbags_overdrive. loaded successfully' "${RUNNER_TEMP}/overdrive.log"
+          grep -F 'lootbags_ascension' "${RUNNER_TEMP}/overdrive.log"
+          ! grep -E 'Error loading registry data|Failed to parse.*(lootbags_ascension|lootbags_tech_op)|Failed to load function lootbags_overdrive:scavenger_kill' "${RUNNER_TEMP}/overdrive.log"
