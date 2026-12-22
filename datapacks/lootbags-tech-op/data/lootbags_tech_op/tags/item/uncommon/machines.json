@@ -7,6 +7,10 @@
     {
       "id": "hbm:machine_shredder",
       "required": false
+    },
+    {
+      "id": "hbm:machine_diesel",
+      "required": false
     }
   ]
 }

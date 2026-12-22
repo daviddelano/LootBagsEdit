@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "ae2:fluix_smart_dense_cable",
+      "required": false
+    },
+    {
+      "id": "ae2:controller",
+      "required": false
+    },
+    {
+      "id": "ae2:drive",
+      "required": false
+    },
+    {
+      "id": "ae2:pattern_access_terminal",
+      "required": false
+    },
+    {
+      "id": "ae2:me_p2p_tunnel",
+      "required": false
+    },
+    {
+      "id": "ae2:molecular_assembler",
+      "required": false
+    }
+  ]
+}

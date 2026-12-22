@@ -1,11 +1,39 @@
 {
   "values": [
     {
-      "id": "hbm:gun_coilgun",
+      "id": "hbm:gun_aberrator",
       "required": false
     },
     {
-      "id": "hbm:gun_minigun",
+      "id": "hbm:gun_aberrator_eott",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_amat_penance",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_amat_subtlety",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_fatman",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_folly",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_minigun_dual",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_minigun_lacunae",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_n_i_4_n_i",
       "required": false
     },
     {
@@ -17,7 +45,11 @@
       "required": false
     },
     {
-      "id": "hbm:gun_lasrifle",
+      "id": "hbm:dnt_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:meteorite_sword_baleful",
       "required": false
     }
   ]

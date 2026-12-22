@@ -1,11 +1,63 @@
 {
   "values": [
     {
-      "id": "hbm:ammo_standard_m44_fmj",
+      "id": "hbm:ammo_standard_m44_ap",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_m44_express",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_m357_ap",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_p9_ap",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_p45_ap",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g10",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g10_slug",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g10_shrapnel",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g12_slug",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g12_magnum",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_r556_ap",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_r556_jhp",
       "required": false
     },
     {
       "id": "hbm:ammo_standard_r762_fmj",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_r762_sp",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_r762_jhp",
       "required": false
     }
   ]

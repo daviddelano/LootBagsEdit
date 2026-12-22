@@ -1,11 +1,67 @@
 {
   "values": [
     {
-      "id": "hbm:gun_heavy_revolver",
+      "id": "hbm:gun_uzi",
       "required": false
     },
     {
-      "id": "hbm:gun_carbine",
+      "id": "hbm:gun_star_f_akimbo",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_mas36",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_maresleg_broken",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_spas12",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_g3",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_stg77",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_panzerschreck",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_flamer",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_laser_pistol",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_drill",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_chemthrower",
+      "required": false
+    },
+    {
+      "id": "hbm:desh_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:big_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:meteorite_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:meteorite_sword_hardened",
       "required": false
     }
   ]

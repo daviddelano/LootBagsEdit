@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "hbm:nuke_prototype",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_boy",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_gadget",
+      "required": false
+    },
+    {
+      "id": "hbm:det_nuke",
+      "required": false
+    }
+  ]
+}

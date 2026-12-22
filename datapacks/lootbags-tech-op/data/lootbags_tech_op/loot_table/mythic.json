@@ -4,8 +4,8 @@
     {
       "rolls": {
         "type": "minecraft:uniform",
-        "min": 4,
-        "max": 9
+        "min": 7,
+        "max": 12
       },
       "entries": [
         {
@@ -58,38 +58,14 @@
         },
         {
           "type": "minecraft:tag",
-          "name": "lootbags_tech_op:mythic/weapons",
-          "weight": 1,
-          "expand": true
-        },
-        {
-          "type": "minecraft:tag",
-          "name": "lootbags_tech_op:mythic/ammo",
-          "weight": 2,
-          "expand": true
-        },
-        {
-          "type": "minecraft:tag",
           "name": "lootbags_tech_op:mythic/isotopes",
           "weight": 2,
           "expand": true
         },
         {
-          "type": "minecraft:tag",
-          "name": "lootbags_tech_op:mythic/ordnance_parts",
-          "weight": 1,
-          "expand": true
-        },
-        {
-          "type": "minecraft:tag",
-          "name": "lootbags_tech_op:mythic/machines",
-          "weight": 1,
-          "expand": true
-        },
-        {
           "type": "minecraft:item",
           "name": "minecraft:netherite_pickaxe",
-          "weight": 2,
+          "weight": 6,
           "functions": [
             {
               "function": "minecraft:set_enchantments",
@@ -104,7 +80,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:netherite_sword",
-          "weight": 2,
+          "weight": 6,
           "functions": [
             {
               "function": "minecraft:set_enchantments",
@@ -119,7 +95,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:netherite_axe",
-          "weight": 2,
+          "weight": 6,
           "functions": [
             {
               "function": "minecraft:set_enchantments",
@@ -134,7 +110,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:netherite_shovel",
-          "weight": 2,
+          "weight": 6,
           "functions": [
             {
               "function": "minecraft:set_enchantments",
@@ -149,7 +125,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:bow",
-          "weight": 2,
+          "weight": 6,
           "functions": [
             {
               "function": "minecraft:set_enchantments",
@@ -161,46 +137,76 @@
           ]
         },
         {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/weapons",
+          "weight": 2,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/ammo",
+          "weight": 4,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/ammo_containers",
+          "weight": 7,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/machines",
+          "weight": 3,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/network_parts",
+          "weight": 4,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/generators",
+          "weight": 3,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/airdrop_flares",
+          "weight": 9,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/airstrikes",
+          "weight": 6,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/ordnance_parts",
+          "weight": 4,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:mythic/nukes",
+          "weight": 3,
+          "expand": true
+        },
+        {
           "type": "minecraft:item",
           "name": "minecraft:diamond",
-          "weight": 8,
+          "weight": 10,
           "functions": [
             {
               "function": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
-                "min": 4,
-                "max": 12
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:netherite_ingot",
-          "weight": 5,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 3
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:enchanted_golden_apple",
-          "weight": 3,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 2
+                "min": 8,
+                "max": 24
               }
             }
           ]
@@ -208,14 +214,105 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:emerald",
-          "weight": 5,
+          "weight": 10,
           "functions": [
             {
               "function": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
-                "min": 6,
-                "max": 18
+                "min": 12,
+                "max": 24
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_ingot",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:enchanted_golden_apple",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_scrap",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 4,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:experience_bottle",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 12,
+                "max": 24
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:firework_star",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_data": "{lootbags_machine_flare:1b}",
+                "minecraft:custom_name": {
+                  "text": "Machine Supply Flare",
+                  "color": "aqua",
+                  "italic": false
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "Hold Use to call a machine supply drop.",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ],
+                "minecraft:consumable": {
+                  "consume_seconds": 0.65,
+                  "animation": "toot_horn",
+                  "sound": "minecraft:entity.firework_rocket.launch",
+                  "has_consume_particles": false
+                }
               }
             }
           ]
@@ -281,20 +378,6 @@
         {
           "function": "minecraft:filtered",
           "item_filter": {
-            "items": "#lootbags_tech_op:mythic/ammo"
-          },
-          "on_pass": {
-            "function": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "min": 4,
-              "max": 12
-            }
-          }
-        },
-        {
-          "function": "minecraft:filtered",
-          "item_filter": {
             "items": "#lootbags_tech_op:mythic/isotopes"
           },
           "on_pass": {
@@ -303,6 +386,34 @@
               "type": "minecraft:uniform",
               "min": 1,
               "max": 4
+            }
+          }
+        },
+        {
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:mythic/ammo"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 6,
+              "max": 18
+            }
+          }
+        },
+        {
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:mythic/airdrop_flares"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 4,
+              "max": 9
             }
           }
         }

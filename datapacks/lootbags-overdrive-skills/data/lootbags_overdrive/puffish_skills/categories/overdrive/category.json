@@ -1,0 +1,12 @@
+{
+  "unlocked_by_default": true,
+  "title": "Loot Bags Overdrive",
+  "description": "Hunt mobs and mine ores to unlock more bags, stronger gear and radiation resistance.",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/adventure.png"
+}

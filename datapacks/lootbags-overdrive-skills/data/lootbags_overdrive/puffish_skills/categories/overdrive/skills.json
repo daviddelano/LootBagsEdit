@@ -1,0 +1,53 @@
+{
+  "first_find": {
+    "x": 0,
+    "y": 0,
+    "root": true,
+    "definition": "first_find"
+  },
+  "scavenger": {
+    "x": -70,
+    "y": -60,
+    "definition": "scavenger"
+  },
+  "field_luck": {
+    "x": -142,
+    "y": -60,
+    "definition": "field_luck"
+  },
+  "quartermaster": {
+    "x": -213,
+    "y": -60,
+    "definition": "quartermaster"
+  },
+  "prospector": {
+    "x": 0,
+    "y": 69,
+    "definition": "prospector"
+  },
+  "excavator": {
+    "x": 0,
+    "y": 136,
+    "definition": "excavator"
+  },
+  "fortune_x": {
+    "x": 0,
+    "y": 205,
+    "definition": "fortune_x"
+  },
+  "field_medic": {
+    "x": 70,
+    "y": -60,
+    "definition": "field_medic"
+  },
+  "rad_ward": {
+    "x": 142,
+    "y": -60,
+    "definition": "rad_ward"
+  },
+  "walking_tank": {
+    "x": 213,
+    "y": -60,
+    "definition": "walking_tank"
+  }
+}

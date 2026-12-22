@@ -1,0 +1,32 @@
+{
+  "values": [
+    {
+      "id": "ae2:fluix_covered_dense_cable",
+      "required": false
+    },
+    {
+      "id": "ae2:energy_cell",
+      "required": false
+    },
+    {
+      "id": "ae2:controller",
+      "required": false
+    },
+    {
+      "id": "ae2:drive",
+      "required": false
+    },
+    {
+      "id": "ae2:crafting_terminal",
+      "required": false
+    },
+    {
+      "id": "ae2:interface",
+      "required": false
+    },
+    {
+      "id": "ae2:pattern_encoding_terminal",
+      "required": false
+    }
+  ]
+}

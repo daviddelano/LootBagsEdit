@@ -1,0 +1,272 @@
+{
+  "first_find": {
+    "title": "First Find",
+    "description": "+3 Luck. Gain a Fortune Talisman for more frequent bag drops.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:rabbit_foot"
+      }
+    },
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 3,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "give @s mob_loot_bags:fortune_talisman"
+        }
+      }
+    ]
+  },
+  "scavenger": {
+    "title": "Scavenger",
+    "description": "+4 Luck. Eligible kills gain a 55% chance of an extra bag.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:chest"
+      }
+    },
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 4,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "lootbags_overdrive_scavenger"
+        }
+      }
+    ]
+  },
+  "field_luck": {
+    "title": "Loaded Dice",
+    "description": "+6 Luck and +3 attack damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 6,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:attack_damage",
+          "value": 3,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "quartermaster": {
+    "title": "Quartermaster",
+    "description": "+7 Luck. Eligible kills now grant one extra bag and can grant a second.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 7,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "lootbags_overdrive_quartermaster"
+        }
+      }
+    ]
+  },
+  "prospector": {
+    "title": "Prospector",
+    "description": "+6 mining efficiency and a Fortune V Netherite pickaxe.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:diamond_pickaxe"
+      }
+    },
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:mining_efficiency",
+          "value": 6,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "loot give @s loot lootbags_overdrive:fortune_5"
+        }
+      }
+    ]
+  },
+  "excavator": {
+    "title": "Excavator",
+    "description": "+0.75 block break speed and +2 Luck.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_pickaxe"
+      }
+    },
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:block_break_speed",
+          "value": 0.75,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:luck",
+          "value": 2,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fortune_x": {
+    "title": "Fortune X",
+    "description": "Gain a Netherite pickaxe with Fortune, Efficiency, and Unbreaking X.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_pickaxe"
+      }
+    },
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "loot give @s loot lootbags_overdrive:fortune_10"
+        }
+      }
+    ]
+  },
+  "field_medic": {
+    "title": "Field Medic",
+    "description": "+10 maximum health and +4 armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_apple"
+      }
+    },
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:max_health",
+          "value": 10,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:armor",
+          "value": 4,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "rad_ward": {
+    "title": "Radiation Ward",
+    "description": "NTM Next Rad-X stays active while this skill is unlocked.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:shield"
+      }
+    },
+    "cost": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "lootbags_overdrive_radward"
+        }
+      }
+    ]
+  },
+  "walking_tank": {
+    "title": "Walking Tank",
+    "description": "+16 maximum health, +4 armor toughness, and +0.5 knockback resistance.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_chestplate"
+      }
+    },
+    "cost": 2,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:max_health",
+          "value": 16,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:armor_toughness",
+          "value": 4,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:knockback_resistance",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ]
+  }
+}

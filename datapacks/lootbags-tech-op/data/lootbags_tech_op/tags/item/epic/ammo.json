@@ -1,11 +1,47 @@
 {
   "values": [
     {
-      "id": "hbm:ammo_standard_g12_slug",
+      "id": "hbm:ammo_standard_r762_ap",
       "required": false
     },
     {
-      "id": "hbm:ammo_standard_r762_ap",
+      "id": "hbm:ammo_standard_r762_he",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g12_flechette",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g12_phosphorus",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g10_explosive",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_b75",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g40_he",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g40_demo",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_flame_gas",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_flame_diesel",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_rocket_he",
       "required": false
     },
     {

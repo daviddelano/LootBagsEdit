@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Loot Bags Overdrive skill tree for Pufferfish\u2019s Skills 0.19.2",
+    "min_format": [
+      107,
+      1
+    ],
+    "max_format": [
+      107,
+      1
+    ]
+  }
+}

@@ -4,8 +4,8 @@
     {
       "rolls": {
         "type": "minecraft:uniform",
-        "min": 1,
-        "max": 3
+        "min": 2,
+        "max": 4
       },
       "entries": [
         {
@@ -39,8 +39,50 @@
           "expand": true
         },
         {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:common/weapons",
+          "weight": 2,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:common/ammo",
+          "weight": 4,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:common/ammo_containers",
+          "weight": 7,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:common/machines",
+          "weight": 3,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:common/network_parts",
+          "weight": 4,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:common/generators",
+          "weight": 3,
+          "expand": true
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:common/basic_flares",
+          "weight": 3,
+          "expand": true
+        },
+        {
           "type": "minecraft:empty",
-          "weight": 20
+          "weight": 14
         }
       ],
       "functions": [
@@ -113,6 +155,99 @@
               "max": 16
             }
           }
+        },
+        {
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:common/ammo"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 6,
+              "max": 18
+            }
+          }
+        },
+        {
+          "function": "minecraft:filtered",
+          "item_filter": {
+            "items": "#lootbags_tech_op:common/basic_flares"
+          },
+          "on_pass": {
+            "function": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_ingot",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 4,
+                "max": 12
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:coal",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 8,
+                "max": 20
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bread",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 4,
+                "max": 12
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_ingot",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 6,
+                "max": 16
+              }
+            }
+          ]
         }
       ]
     }

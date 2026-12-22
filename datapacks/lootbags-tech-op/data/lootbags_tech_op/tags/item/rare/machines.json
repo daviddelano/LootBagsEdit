@@ -7,6 +7,18 @@
     {
       "id": "hbm:machine_refinery",
       "required": false
+    },
+    {
+      "id": "hbm:machine_ammo_press",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_battery",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_centrifuge",
+      "required": false
     }
   ]
 }

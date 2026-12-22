@@ -1,0 +1,32 @@
+{
+  "values": [
+    {
+      "id": "hbm:nuke_man",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_mike",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_tsar",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_fleija",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_solinium",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_n2",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_custom",
+      "required": false
+    }
+  ]
+}

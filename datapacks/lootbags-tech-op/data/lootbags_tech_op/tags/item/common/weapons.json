@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "hbm:gun_star_f",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_light_revolver",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_liberator",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_pepperbox",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_flaregun",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_fireext",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:redstone_sword",
+      "required": false
+    }
+  ]
+}

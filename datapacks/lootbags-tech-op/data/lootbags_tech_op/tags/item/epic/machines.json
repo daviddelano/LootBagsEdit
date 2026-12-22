@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "hbm:machine_assembly_machine",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_chemical_plant",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_rtg_grey",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_radiolysis",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_turbinegas",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_reactor_small",
+      "required": false
+    }
+  ]
+}

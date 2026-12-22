@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "hbm:bomb_caller_carpet_bombing",
+      "required": false
+    },
+    {
+      "id": "hbm:bomb_caller_vt_stinger_rockets",
+      "required": false
+    }
+  ]
+}

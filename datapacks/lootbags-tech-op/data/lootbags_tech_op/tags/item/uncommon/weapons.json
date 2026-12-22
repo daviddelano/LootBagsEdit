@@ -1,0 +1,52 @@
+{
+  "values": [
+    {
+      "id": "hbm:gun_double_barrel",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_heavy_revolver",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_henry",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_greasegun",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_lag",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_maresleg",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_am180",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_carbine",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_b92",
+      "required": false
+    },
+    {
+      "id": "hbm:titanium_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:cobalt_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:cobalt_decorated_sword",
+      "required": false
+    }
+  ]
+}

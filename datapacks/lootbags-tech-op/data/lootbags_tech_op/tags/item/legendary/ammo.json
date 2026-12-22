@@ -1,7 +1,19 @@
 {
   "values": [
     {
-      "id": "hbm:ammo_standard_b75",
+      "id": "hbm:ammo_standard_bmg50_fmj",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_bmg50_ap",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_bmg50_du",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_bmg50_jhp",
       "required": false
     },
     {
@@ -9,7 +21,35 @@
       "required": false
     },
     {
-      "id": "hbm:ammo_standard_bmg50_fmj",
+      "id": "hbm:ammo_standard_g40_heat",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g40_inc",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_b75_exp",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_b75_inc",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_rocket_heat",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_rocket_demo",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_coil_tungsten",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_capacitor_ir",
       "required": false
     }
   ]

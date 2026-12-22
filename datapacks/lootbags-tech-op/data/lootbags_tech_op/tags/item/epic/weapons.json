@@ -1,15 +1,79 @@
 {
   "values": [
     {
-      "id": "hbm:gun_spas12",
+      "id": "hbm:gun_autoshotgun",
       "required": false
     },
     {
-      "id": "hbm:gun_g3",
+      "id": "hbm:gun_light_revolver_atlas",
       "required": false
     },
     {
-      "id": "hbm:gun_laser_pistol",
+      "id": "hbm:gun_heavy_revolver_lilmac",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_heavy_revolver_protege",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_henry_lincoln",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_maresleg_akimbo",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_uzi_akimbo",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_g3_zebra",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_laser_pistol_pew_pew",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_congolake",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_stinger",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_missile_launcher",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_charge_thrower",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_bolter",
+      "required": false
+    },
+    {
+      "id": "hbm:cmb_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:meteorite_sword_alloyed",
+      "required": false
+    },
+    {
+      "id": "hbm:meteorite_sword_machined",
+      "required": false
+    },
+    {
+      "id": "hbm:meteorite_sword_treated",
+      "required": false
+    },
+    {
+      "id": "hbm:meteorite_sword_reforged",
       "required": false
     }
   ]

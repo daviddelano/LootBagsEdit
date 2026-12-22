@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "ae2:fluix_smart_cable",
+      "required": false
+    },
+    {
+      "id": "ae2:energy_cell",
+      "required": false
+    },
+    {
+      "id": "ae2:storage_bus",
+      "required": false
+    },
+    {
+      "id": "ae2:import_bus",
+      "required": false
+    },
+    {
+      "id": "ae2:export_bus",
+      "required": false
+    }
+  ]
+}

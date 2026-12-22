@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "hbm:machine_wood_burner",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_furnace_brick",
+      "required": false
+    }
+  ]
+}

@@ -11,6 +11,18 @@
     {
       "id": "hbm:warhead_generic_large",
       "required": false
+    },
+    {
+      "id": "hbm:warhead_nuclear",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_advanced_kit",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_electric_kit",
+      "required": false
     }
   ]
 }

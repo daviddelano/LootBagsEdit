@@ -7,6 +7,18 @@
     {
       "id": "hbm:machine_missile_assembly",
       "required": false
+    },
+    {
+      "id": "hbm:machine_turbine",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_reactor",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_industrial_turbine",
+      "required": false
     }
   ]
 }

@@ -1,15 +1,19 @@
 {
   "values": [
     {
-      "id": "hbm:machine_assembly_factory",
-      "required": false
-    },
-    {
       "id": "hbm:machine_missile_assembly",
       "required": false
     },
     {
-      "id": "hbm:machine_rotary_furnace",
+      "id": "hbm:machine_large_turbine",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_reactor",
+      "required": false
+    },
+    {
+      "id": "hbm:meteor_battery",
       "required": false
     }
   ]

@@ -1,0 +1,56 @@
+{
+  "values": [
+    {
+      "id": "hbm:ammo_standard_m44_fmj",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_m44_jhp",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_m44_sp",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_p9_fmj",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_p9_sp",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_p45_fmj",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_p45_jhp",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g12",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g12_bp",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g12_bp_slug",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_r556_fmj",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_r556_sp",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_b92_ammo",
+      "required": false
+    }
+  ]
+}

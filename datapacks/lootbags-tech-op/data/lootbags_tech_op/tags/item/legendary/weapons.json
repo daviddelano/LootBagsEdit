@@ -1,15 +1,107 @@
 {
   "values": [
     {
-      "id": "hbm:gun_autoshotgun",
-      "required": false
-    },
-    {
-      "id": "hbm:gun_bolter",
-      "required": false
-    },
-    {
       "id": "hbm:gun_amat",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_autoshotgun_heretic",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_autoshotgun_sexy",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_autoshotgun_shredder",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_double_barrel_sacred_dragon",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_flamer_daybreaker",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_flamer_topaz",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_laser_pistol_morning_glory",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_light_revolver_dani",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_coilgun",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_minigun",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_m2",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_lasrifle",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_mk108",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_quadro",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_hangman",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_pa_melee",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_pa_ranged",
+      "required": false
+    },
+    {
+      "id": "hbm:schrabidium_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:starmetal_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:elec_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:meteorite_sword_bred",
+      "required": false
+    },
+    {
+      "id": "hbm:meteorite_sword_etched",
+      "required": false
+    },
+    {
+      "id": "hbm:meteorite_sword_fused",
+      "required": false
+    },
+    {
+      "id": "hbm:meteorite_sword_irradiated",
+      "required": false
+    },
+    {
+      "id": "hbm:meteorite_sword_seared",
       "required": false
     }
   ]

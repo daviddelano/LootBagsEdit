@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "hbm:nuke_starter_kit",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_electric_kit",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_commercially_kit",
+      "required": false
+    },
+    {
+      "id": "hbm:warhead_generic_medium",
+      "required": false
+    }
+  ]
+}

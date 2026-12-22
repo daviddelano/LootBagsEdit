@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "powah:thermo_generator_blazing",
+      "required": false
+    },
+    {
+      "id": "powah:reactor_blazing",
+      "required": false
+    },
+    {
+      "id": "powah:solar_panel_blazing",
+      "required": false
+    }
+  ]
+}

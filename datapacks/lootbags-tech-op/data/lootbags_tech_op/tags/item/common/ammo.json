@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "hbm:ammo_standard_p22_fmj",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_p22_sp",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_p22_jhp",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_m357_bp",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_m357_fmj",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_stone",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_stone_iron",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_stone_shot",
+      "required": false
+    }
+  ]
+}

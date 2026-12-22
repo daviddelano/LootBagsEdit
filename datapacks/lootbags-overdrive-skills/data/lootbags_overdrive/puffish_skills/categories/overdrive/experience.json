@@ -1,0 +1,51 @@
+{
+  "experience_per_level": {
+    "type": "expression",
+    "data": {
+      "expression": "min(24 + level * 7, 130)"
+    }
+  },
+  "sources": [
+    {
+      "type": "puffish_skills:kill_entity",
+      "data": {
+        "variables": {
+          "xp": {
+            "operations": [
+              {
+                "type": "get_dropped_experience"
+              }
+            ]
+          }
+        },
+        "experience": "max(0, xp * 3)"
+      }
+    },
+    {
+      "type": "puffish_skills:mine_block",
+      "data": {
+        "variables": {
+          "ore": {
+            "operations": [
+              {
+                "type": "get_mined_block_state"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "block": "#lootbags_overdrive:skill_ores"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "ore",
+            "expression": "8"
+          }
+        ]
+      }
+    }
+  ]
+}

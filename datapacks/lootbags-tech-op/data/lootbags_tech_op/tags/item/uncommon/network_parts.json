@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "ae2:fluix_covered_cable",
+      "required": false
+    },
+    {
+      "id": "ae2:quartz_glass",
+      "required": false
+    },
+    {
+      "id": "ae2:fluix_glass_cable",
+      "required": false
+    }
+  ]
+}

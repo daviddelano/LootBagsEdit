@@ -1,11 +1,15 @@
 {
   "values": [
     {
-      "id": "hbm:ammo_standard_coil_tungsten",
+      "id": "hbm:ammo_standard_bmg50_he",
       "required": false
     },
     {
-      "id": "hbm:ammo_standard_r762_he",
+      "id": "hbm:ammo_standard_bmg50_sm",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_coil_ferrouranium",
       "required": false
     },
     {
@@ -14,6 +18,22 @@
     },
     {
       "id": "hbm:ammo_standard_tau_uranium",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_flame_balefire",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_nuke_standard",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_nuke_high",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_nuke_tots",
       "required": false
     }
   ]

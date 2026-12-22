@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "powah:thermo_generator_niotic",
+      "required": false
+    },
+    {
+      "id": "powah:reactor_niotic",
+      "required": false
+    },
+    {
+      "id": "powah:reactor_spirited",
+      "required": false
+    }
+  ]
+}
