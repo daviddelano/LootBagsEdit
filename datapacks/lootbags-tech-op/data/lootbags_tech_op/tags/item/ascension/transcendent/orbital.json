@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "hbm:launchpad_soyuz",
+      "required": false
+    },
+    {
+      "id": "hbm:missile_soyuz_0",
+      "required": false
+    },
+    {
+      "id": "hbm:sat_chip",
+      "required": false
+    },
+    {
+      "id": "hbm:sat_dock",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_satlinker",
+      "required": false
+    },
+    {
+      "id": "hbm:satellite_miner_astro",
+      "required": false
+    },
+    {
+      "id": "hbm:satellite_science",
+      "required": false
+    },
+    {
+      "id": "hbm:satellite_science_assembler",
+      "required": false
+    },
+    {
+      "id": "hbm:satellite_ray_scan",
+      "required": false
+    }
+  ]
+}

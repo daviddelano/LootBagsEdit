@@ -13,23 +13,19 @@
       "required": false
     },
     {
-      "id": "hbm:machine_reactor",
+      "id": "hbm:machine_radiolysis",
       "required": false
     },
     {
-      "id": "hbm:machine_turbine",
+      "id": "hbm:machine_turbinegas",
       "required": false
     },
     {
-      "id": "hbm:machine_large_turbine",
+      "id": "hbm:machine_industrial_turbine",
       "required": false
     },
     {
       "id": "hbm:machine_missile_assembly",
-      "required": false
-    },
-    {
-      "id": "hbm:machine_radiolysis",
       "required": false
     },
     {

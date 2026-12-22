@@ -5,26 +5,24 @@ final class DropPolicy {
     private DropPolicy() {}
 
     enum Tier {
-        ASTRAL("astral", 0x57E8F0, 5, 8, 0.0040),
-        TRANSCENDENT("transcendent", 0xFFBE59, 8, 16, 0.0018),
-        SINGULARITY("singularity", 0xDF76FF, 10, 22, 0.0006);
+        ASTRAL("astral", 0x57E8F0, 5, 0.040),
+        TRANSCENDENT("transcendent", 0xFFBE59, 8, 0.024),
+        SINGULARITY("singularity", 0xDF76FF, 10, 0.012);
 
         final String id;
         final int color;
         final int requiredLooting;
-        final int requiredLuck;
         final double chance;
 
-        Tier(String id, int color, int requiredLooting, int requiredLuck, double chance) {
+        Tier(String id, int color, int requiredLooting, double chance) {
             this.id = id;
             this.color = color;
             this.requiredLooting = requiredLooting;
-            this.requiredLuck = requiredLuck;
             this.chance = chance;
         }
 
-        boolean eligible(int looting, double luck) {
-            return looting >= requiredLooting && luck >= requiredLuck;
+        boolean eligible(int looting) {
+            return looting >= requiredLooting;
         }
     }
 
@@ -37,13 +35,14 @@ final class DropPolicy {
         double threshold = 0;
         for (int index = TIERS.length - 1; index >= 0; index--) {
             Tier tier = TIERS[index];
-            if (!tier.eligible(looting, luck)) {
+            if (!tier.eligible(looting)) {
                 continue;
             }
             int rank = index + 1;
             eligibleRank = Math.max(eligibleRank, rank);
-            double surplus = (looting - tier.requiredLooting) + (luck - tier.requiredLuck) / 4;
-            threshold += tier.chance * (1 + Math.min(3, surplus * 0.12));
+            double surplus = looting - tier.requiredLooting;
+            double bonus = surplus * 0.06 + Math.max(0, luck) * 0.025;
+            threshold += tier.chance * (1 + Math.min(2, bonus));
             if (natural < 0 && roll < threshold) {
                 natural = rank;
             }

@@ -1,0 +1,51 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hbm"
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 7,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hbm:fluid_barrel",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "hbm:fluid_content": {
+                  "type": "hbm:kerosene_reform",
+                  "amount": 16000
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 7,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hbm:fluid_barrel",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "hbm:fluid_content": {
+                  "type": "hbm:oxygen",
+                  "amount": 16000
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

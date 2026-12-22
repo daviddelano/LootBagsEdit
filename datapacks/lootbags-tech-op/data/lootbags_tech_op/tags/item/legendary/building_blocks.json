@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "id": "hbm:reinforced_ducrete",
+      "required": false
+    },
+    {
+      "id": "hbm:reinforced_laminate",
+      "required": false
+    },
+    {
+      "id": "hbm:reinforced_laminate_pane",
+      "required": false
+    },
+    {
+      "id": "hbm:reinforced_light",
+      "required": false
+    },
+    {
+      "id": "hbm:concrete_super",
+      "required": false
+    },
+    {
+      "id": "hbm:deco_tungsten",
+      "required": false
+    },
+    {
+      "id": "hbm:deco_titanium",
+      "required": false
+    },
+    {
+      "id": "hbm:deco_rbmk_smooth",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_beam",
+      "required": false
+    },
+    {
+      "id": "hbm:brick_obsidian_stairs",
+      "required": false
+    }
+  ]
+}

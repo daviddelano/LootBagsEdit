@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "id": "hbm:brick_ducrete",
+      "required": false
+    },
+    {
+      "id": "hbm:brick_ducrete_slab",
+      "required": false
+    },
+    {
+      "id": "hbm:ducrete_smooth",
+      "required": false
+    },
+    {
+      "id": "hbm:ducrete_smooth_stairs",
+      "required": false
+    },
+    {
+      "id": "hbm:concrete_ext_machine",
+      "required": false
+    },
+    {
+      "id": "hbm:concrete_ext_machine_stripe",
+      "required": false
+    },
+    {
+      "id": "hbm:reinforced_glass",
+      "required": false
+    },
+    {
+      "id": "hbm:reinforced_glass_pane",
+      "required": false
+    },
+    {
+      "id": "hbm:reinforced_stone",
+      "required": false
+    },
+    {
+      "id": "hbm:deco_titanium",
+      "required": false
+    }
+  ]
+}

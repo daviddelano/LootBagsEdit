@@ -1,7 +1,7 @@
 {
   "values": [
     {
-      "id": "hbm:machine_large_turbine",
+      "id": "hbm:satellite_miner_astro",
       "required": false
     }
   ]

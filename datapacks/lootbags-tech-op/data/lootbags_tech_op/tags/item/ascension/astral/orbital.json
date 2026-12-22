@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "hbm:sat_chip",
+      "required": false
+    },
+    {
+      "id": "hbm:sat_dock",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_satlinker",
+      "required": false
+    },
+    {
+      "id": "hbm:satellite_radar",
+      "required": false
+    },
+    {
+      "id": "hbm:satellite_scanner",
+      "required": false
+    },
+    {
+      "id": "hbm:satellite_science_sensor",
+      "required": false
+    }
+  ]
+}

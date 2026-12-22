@@ -668,7 +668,7 @@
       "entries": [
         {
           "type": "minecraft:tag",
-          "name": "lootbags_tech_op:ascension/singularity/kit/hbm/machine_large_turbine",
+          "name": "lootbags_tech_op:ascension/singularity/kit/hbm/machine_industrial_turbine",
           "expand": true
         }
       ],
@@ -836,6 +836,123 @@
         {
           "function": "minecraft:set_count",
           "count": 12
+        }
+      ]
+    },
+    {
+      "rolls": 4,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:ascension/singularity/building_blocks",
+          "expand": true,
+          "weight": 1
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_count",
+          "count": {
+            "type": "minecraft:uniform",
+            "min": 48,
+            "max": 64
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 4,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:ascension/singularity/orbital",
+          "expand": true,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:ascension/singularity/kit/hbm/satellite_miner_astro",
+          "expand": true,
+          "weight": 1
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_count",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:ascension/singularity/kit/hbm/launchpad_soyuz",
+          "expand": true,
+          "weight": 1
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_count",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:ascension/singularity/kit/hbm/missile_soyuz_0",
+          "expand": true,
+          "weight": 1
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_count",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:ascension/singularity/kit/hbm/sat_chip",
+          "expand": true,
+          "weight": 1
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_count",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:ascension/singularity/kit/hbm/sat_dock",
+          "expand": true,
+          "weight": 1
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_count",
+          "count": 1
         }
       ]
     }

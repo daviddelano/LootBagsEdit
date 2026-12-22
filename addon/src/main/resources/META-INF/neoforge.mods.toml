@@ -4,7 +4,7 @@ license = "All Rights Reserved"
 
 [[mods]]
 modId = "lootbags_ascension"
-version = "1.1.0"
+version = "1.2.0"
 displayName = "Loot Bags Ascension"
 description = "Three endgame tiers for Mob Loot Bags, unlocked through Looting and Luck."
 
@@ -28,3 +28,6 @@ type = "required"
 versionRange = "[2.0.0,3)"
 ordering = "AFTER"
 side = "BOTH"
+
+[[mixins]]
+config = "lootbags_ascension.mixins.json"

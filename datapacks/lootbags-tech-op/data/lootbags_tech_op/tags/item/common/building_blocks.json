@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "hbm:concrete",
+      "required": false
+    },
+    {
+      "id": "hbm:concrete_smooth",
+      "required": false
+    },
+    {
+      "id": "hbm:concrete_gray",
+      "required": false
+    },
+    {
+      "id": "hbm:concrete_white",
+      "required": false
+    },
+    {
+      "id": "hbm:brick_concrete",
+      "required": false
+    },
+    {
+      "id": "hbm:brick_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "hbm:brick_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "hbm:brick_fire",
+      "required": false
+    }
+  ]
+}

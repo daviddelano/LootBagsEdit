@@ -220,6 +220,38 @@
           }
         }
       ]
+    },
+    {
+      "rolls": 2,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:ascension/astral/building_blocks",
+          "expand": true,
+          "weight": 1
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_count",
+          "count": {
+            "type": "minecraft:uniform",
+            "min": 48,
+            "max": 64
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 2,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:ascension/astral/orbital",
+          "expand": true,
+          "weight": 1
+        }
+      ]
     }
   ]
 }

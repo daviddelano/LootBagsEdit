@@ -95,37 +95,6 @@
         {
           "type": "minecraft:empty",
           "weight": 14
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:firework_star",
-          "weight": 5,
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "minecraft:custom_data": "{lootbags_machine_flare:1b}",
-                "minecraft:custom_name": {
-                  "text": "Machine Supply Flare",
-                  "color": "aqua",
-                  "italic": false
-                },
-                "minecraft:lore": [
-                  {
-                    "text": "Hold Use to call a machine supply drop.",
-                    "color": "gray",
-                    "italic": false
-                  }
-                ],
-                "minecraft:consumable": {
-                  "consume_seconds": 0.65,
-                  "animation": "toot_horn",
-                  "sound": "minecraft:entity.firework_rocket.launch",
-                  "has_consume_particles": false
-                }
-              }
-            }
-          ]
         }
       ],
       "functions": [
@@ -249,6 +218,27 @@
               }
             }
           ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:epic/building_blocks",
+          "expand": true,
+          "weight": 1
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_count",
+          "count": {
+            "type": "minecraft:uniform",
+            "min": 42,
+            "max": 58
+          }
         }
       ]
     }

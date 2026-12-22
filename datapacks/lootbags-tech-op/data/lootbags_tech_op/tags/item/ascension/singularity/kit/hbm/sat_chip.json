@@ -1,0 +1,8 @@
+{
+  "values": [
+    {
+      "id": "hbm:sat_chip",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "id": "hbm:concrete_black",
+      "required": false
+    },
+    {
+      "id": "hbm:concrete_red",
+      "required": false
+    },
+    {
+      "id": "hbm:concrete_cyan",
+      "required": false
+    },
+    {
+      "id": "hbm:concrete_light_blue",
+      "required": false
+    },
+    {
+      "id": "hbm:concrete_yellow",
+      "required": false
+    },
+    {
+      "id": "hbm:concrete_pillar",
+      "required": false
+    },
+    {
+      "id": "hbm:concrete_rebar",
+      "required": false
+    },
+    {
+      "id": "hbm:concrete_ext_hazard",
+      "required": false
+    },
+    {
+      "id": "hbm:brick_concrete_marked",
+      "required": false
+    },
+    {
+      "id": "hbm:deco_steel",
+      "required": false
+    }
+  ]
+}

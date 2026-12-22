@@ -13,7 +13,7 @@
       "required": false
     },
     {
-      "id": "hbm:machine_battery",
+      "id": "hbm:machine_diesel",
       "required": false
     },
     {

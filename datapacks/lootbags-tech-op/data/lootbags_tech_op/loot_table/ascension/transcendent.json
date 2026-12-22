@@ -230,6 +230,38 @@
           }
         }
       ]
+    },
+    {
+      "rolls": 3,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:ascension/transcendent/building_blocks",
+          "expand": true,
+          "weight": 1
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_count",
+          "count": {
+            "type": "minecraft:uniform",
+            "min": 48,
+            "max": 64
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 3,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "lootbags_tech_op:ascension/transcendent/orbital",
+          "expand": true,
+          "weight": 1
+        }
+      ]
     }
   ]
 }

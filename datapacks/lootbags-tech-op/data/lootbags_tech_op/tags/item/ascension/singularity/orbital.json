@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "hbm:satellite_miner_astro",
+      "required": false
+    },
+    {
+      "id": "hbm:satellite_miner_lunar",
+      "required": false
+    },
+    {
+      "id": "hbm:satellite_science_assembler",
+      "required": false
+    },
+    {
+      "id": "hbm:satellite_science",
+      "required": false
+    },
+    {
+      "id": "hbm:satellite_detector",
+      "required": false
+    },
+    {
+      "id": "hbm:satellite_xenium_resonator",
+      "required": false
+    },
+    {
+      "id": "hbm:missile_soyuz_1",
+      "required": false
+    },
+    {
+      "id": "hbm:missile_soyuz_2",
+      "required": false
+    },
+    {
+      "id": "hbm:missile_soyuz_lander",
+      "required": false
+    }
+  ]
+}

@@ -21,7 +21,7 @@
       "required": false
     },
     {
-      "id": "hbm:machine_reactor_small",
+      "id": "hbm:machine_electric_furnace",
       "required": false
     }
   ]

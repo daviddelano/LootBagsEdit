@@ -9,11 +9,11 @@
       "required": false
     },
     {
-      "id": "hbm:machine_turbine",
+      "id": "hbm:machine_turbinegas",
       "required": false
     },
     {
-      "id": "hbm:machine_reactor",
+      "id": "hbm:machine_radiolysis",
       "required": false
     },
     {

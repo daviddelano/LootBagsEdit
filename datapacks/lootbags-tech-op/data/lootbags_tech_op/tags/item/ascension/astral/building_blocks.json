@@ -1,0 +1,48 @@
+{
+  "values": [
+    {
+      "id": "hbm:reinforced_glass",
+      "required": false
+    },
+    {
+      "id": "hbm:reinforced_glass_pane",
+      "required": false
+    },
+    {
+      "id": "hbm:reinforced_brick",
+      "required": false
+    },
+    {
+      "id": "hbm:reinforced_brick_slab",
+      "required": false
+    },
+    {
+      "id": "hbm:reinforced_stone",
+      "required": false
+    },
+    {
+      "id": "hbm:reinforced_lamp",
+      "required": false
+    },
+    {
+      "id": "hbm:deco_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:deco_pipe_quad",
+      "required": false
+    },
+    {
+      "id": "hbm:deco_pipe_framed_marked",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_beam",
+      "required": false
+    },
+    {
+      "id": "hbm:brick_obsidian",
+      "required": false
+    }
+  ]
+}
