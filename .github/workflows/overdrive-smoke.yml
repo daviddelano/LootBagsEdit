@@ -17,44 +17,32 @@ jobs:
         with:
           distribution: temurin
           java-version: '25'
-      - name: Resolve Pufferfish's Skills 0.19.2 for NeoForge 26.2
+      - name: Load Overdrive against the upstream 0.19.2 sources
         run: |
-          python3 - <<'PY'
-          import hashlib, json, urllib.request
-          from pathlib import Path
-          url = 'https://api.modrinth.com/v2/project/puffish-skills/version'
-          with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'LootBagsEdit/overdrive-smoke'})) as response:
-              versions = json.load(response)
-          versions = [v for v in versions if 'neoforge' in v['loaders'] and '26.2' in v['game_versions'] and '0.19.2' in (v['name']+' '+v['version_number'])]
-          assert versions, 'Missing Pufferfish’s Skills 0.19.2 for NeoForge 26.2'
-          file = next(f for f in versions[0]['files'] if f['primary'])
-          with urllib.request.urlopen(file['url']) as response:
-              binary = response.read()
-          assert hashlib.sha512(binary).hexdigest() == file['hashes']['sha512']
-          Path('addon/smoke-puffish-skills.jar').write_bytes(binary)
-          print(file['filename'])
-          PY
-      - name: Load the skill tree with the real mod
-        run: |
-          sed -i '/\[\[dependencies.lootbags_ascension\]\]/{N;/modId = "mob_loot_bags"/,$d;P;D;}' addon/src/main/resources/META-INF/neoforge.mods.toml
+          mkdir -p "$RUNNER_TEMP/puffish"
+          curl -fsSL https://codeload.github.com/pufmat/skillsmod/tar.gz/0123fe7cc6ea088a35f5221f6b4313b3dd4cf938 | tar -xz -C "$RUNNER_TEMP/puffish" --strip-components=1
+          grep -E '^mod_version *= *0[.]19[.]2$' "$RUNNER_TEMP/puffish/gradle.properties"
+          mv addon/src/main "$RUNNER_TEMP/ascension-src"
+          mkdir -p addon/src/main/java addon/src/main/resources
+          for part in Common NeoForge; do
+            cp -r "$RUNNER_TEMP/puffish/$part/src/main/java/." addon/src/main/java/
+            cp -r "$RUNNER_TEMP/puffish/$part/src/main/resources/." addon/src/main/resources/
+          done
+          sed -i 's/\${version}/0.19.2/g' addon/src/main/resources/META-INF/neoforge.mods.toml
           cp -r datapacks/lootbags-overdrive-skills/data/. addon/src/main/resources/data/
+          sed -i 's/lootbags_ascension {/puffish_skills {/' addon/build.gradle
           cat >> addon/build.gradle <<'GRADLE'
-
-          dependencies {
-              runtimeOnly files('smoke-puffish-skills.jar')
-          }
 
           neoForge.runs {
               overdriveSmoke {
                   type = 'gameTestServer'
-                  systemProperty 'neoforge.enabledGameTestNamespaces', 'lootbags_ascension'
+                  systemProperty 'neoforge.enabledGameTestNamespaces', 'puffish_skills'
               }
           }
           GRADLE
           cd addon
           set +e
           timeout 400s ./gradlew --no-daemon runOverdriveSmoke >"${RUNNER_TEMP}/overdrive.log" 2>&1
-          result=$?
           set -e
           matches="$(grep -A 12 -E 'Data pack .lootbags_overdrive.|Mod configuration|Failed loading|Caused by:|Missing or unsupported mandatory dependencies' "${RUNNER_TEMP}/overdrive.log" | head -50 || true)"
           if test -z "$matches"; then
@@ -63,4 +51,4 @@ jobs:
           while IFS= read -r line; do
             printf '::notice title=Overdrive smoke test::%s\n' "${line//%/%25}"
           done <<< "$matches"
-          grep -E 'Data pack .lootbags_overdrive. loaded successfully' "${RUNNER_TEMP}/overdrive.log" || exit "${result:-1}"
+          grep -E 'Data pack .lootbags_overdrive. loaded successfully' "${RUNNER_TEMP}/overdrive.log" || exit 1
