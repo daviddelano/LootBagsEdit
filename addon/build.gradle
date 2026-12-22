@@ -1,0 +1,28 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+
+group = 'dev.lootbags'
+version = '1.0.0'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+neoForge {
+    version = '26.2.0.95'
+    mods {
+        lootbags_ascension {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+tasks.register('checkDropPolicy', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.lootbags.ascension.DropPolicyCheck'
+}
+
+tasks.named('check') {
+    dependsOn checkDropPolicy
+}

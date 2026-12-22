@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "sophisticatedbackpacks:advanced_pickup_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:advanced_magnet_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_2",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_3",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:crafting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:feeding_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:xp_pump_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:advanced_refill_upgrade",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "sophisticatedbackpacks:gold_backpack",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:diamond_backpack",
+      "required": false
+    }
+  ]
+}

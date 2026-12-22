@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "hbm:ammo_container",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_container_alt",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_bag",
+      "required": false
+    }
+  ]
+}

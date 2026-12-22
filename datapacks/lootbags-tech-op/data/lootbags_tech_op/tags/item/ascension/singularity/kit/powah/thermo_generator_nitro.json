@@ -1,0 +1,8 @@
+{
+  "values": [
+    {
+      "id": "powah:thermo_generator_nitro",
+      "required": false
+    }
+  ]
+}

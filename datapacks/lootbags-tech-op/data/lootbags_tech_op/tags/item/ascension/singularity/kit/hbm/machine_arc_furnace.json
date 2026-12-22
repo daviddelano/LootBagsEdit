@@ -1,0 +1,8 @@
+{
+  "values": [
+    {
+      "id": "hbm:machine_arc_furnace",
+      "required": false
+    }
+  ]
+}

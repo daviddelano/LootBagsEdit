@@ -1,0 +1,60 @@
+{
+  "values": [
+    {
+      "id": "hbm:gun_aberrator",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_aberrator_eott",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_amat_penance",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_fatman",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_folly",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_minigun_dual",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_minigun_lacunae",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_tau",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_tesla_cannon",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_n_i_4_n_i",
+      "required": false
+    },
+    {
+      "id": "hbm:dnt_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:meteorite_sword_baleful",
+      "required": false
+    },
+    {
+      "id": "hbm:starmetal_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:schrabidium_sword",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "hbm:nuke_man",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_mike",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_gadget",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_electric_kit",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_commercially_kit",
+      "required": false
+    },
+    {
+      "id": "hbm:warhead_nuclear",
+      "required": false
+    },
+    {
+      "id": "hbm:bomb_caller_atomic_bomb",
+      "required": false
+    },
+    {
+      "id": "hbm:bomb_caller_carpet_bombing",
+      "required": false
+    },
+    {
+      "id": "hbm:bomb_caller_napalm",
+      "required": false
+    }
+  ]
+}

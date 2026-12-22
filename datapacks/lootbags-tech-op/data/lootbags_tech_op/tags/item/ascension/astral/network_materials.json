@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "ae2:fluix_glass_cable",
+      "required": false
+    },
+    {
+      "id": "ae2:fluix_smart_cable",
+      "required": false
+    },
+    {
+      "id": "ae2:fluix_covered_dense_cable",
+      "required": false
+    },
+    {
+      "id": "ae2:fluix_crystal",
+      "required": false
+    },
+    {
+      "id": "ae2:certus_quartz_crystal",
+      "required": false
+    },
+    {
+      "id": "ae2:engineering_processor",
+      "required": false
+    },
+    {
+      "id": "ae2:logic_processor",
+      "required": false
+    },
+    {
+      "id": "ae2:calculation_processor",
+      "required": false
+    }
+  ]
+}

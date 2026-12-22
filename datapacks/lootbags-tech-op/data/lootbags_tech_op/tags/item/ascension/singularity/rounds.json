@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "id": "hbm:ammo_standard_bmg50_he",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_bmg50_sm",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_coil_ferrouranium",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_capacitor_overcharge",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_tau_uranium",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_flame_balefire",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_nuke_high",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_nuke_tots",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g26_flare_supply",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g26_flare_weapon",
+      "required": false
+    }
+  ]
+}

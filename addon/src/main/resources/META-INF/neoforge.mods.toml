@@ -1,0 +1,30 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "lootbags_ascension"
+version = "1.0.0"
+displayName = "Loot Bags Ascension"
+description = "Three endgame tiers for Mob Loot Bags, unlocked through Looting and Luck."
+
+[[dependencies.lootbags_ascension]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.2.0.95,26.3)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.lootbags_ascension]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.2,26.3)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.lootbags_ascension]]
+modId = "mob_loot_bags"
+type = "required"
+versionRange = "[2.0.0,3)"
+ordering = "AFTER"
+side = "BOTH"

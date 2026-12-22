@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "ironchest:gold_chest",
+      "required": false
+    },
+    {
+      "id": "ironchest:diamond_chest",
+      "required": false
+    },
+    {
+      "id": "ironchest:crystal_chest",
+      "required": false
+    },
+    {
+      "id": "ironchest:iron_to_gold_chest_upgrade",
+      "required": false
+    },
+    {
+      "id": "ironchest:gold_to_diamond_chest_upgrade",
+      "required": false
+    }
+  ]
+}

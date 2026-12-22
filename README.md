@@ -26,3 +26,7 @@ Nether and End Mythic bags and Cursed jackpots use the same pool. Locked and Sum
 The item lists are in `data/lootbags_tech_op/tags/item`. Weights and quantities are in `data/lootbags_tech_op/loot_table`. Optional tag entries allow the loot pack to work with different combinations of tech mods.
 
 For Pufferfish’s Skills 0.19.2 and boosted mob drop rates, use the separate [Loot Bags Overdrive overlay](modpack/README.md).
+
+## Ascension addon
+
+[Loot Bags Ascension](addon/README.md) adds Astral, Transcendent, and Singularity above Mythic. Each tier has its own Looting and Luck gate, artwork, sounds, and gear. This datapack supplies the addon’s endgame rewards for NTM Next, AE2, Powah, Sophisticated Backpacks, and Iron Chests.

@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "sophisticatedbackpacks:diamond_backpack",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:netherite_backpack",
+      "required": false
+    }
+  ]
+}

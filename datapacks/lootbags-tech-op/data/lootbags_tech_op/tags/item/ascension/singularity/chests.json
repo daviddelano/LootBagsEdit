@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "ironchest:crystal_chest",
+      "required": false
+    },
+    {
+      "id": "ironchest:obsidian_chest",
+      "required": false
+    },
+    {
+      "id": "ironchest:diamond_chest",
+      "required": false
+    },
+    {
+      "id": "ironchest:diamond_to_crystal_chest_upgrade",
+      "required": false
+    },
+    {
+      "id": "ironchest:diamond_to_obsidian_chest_upgrade",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "powah:reactor_spirited",
+      "required": false
+    },
+    {
+      "id": "powah:reactor_nitro",
+      "required": false
+    },
+    {
+      "id": "powah:thermo_generator_spirited",
+      "required": false
+    },
+    {
+      "id": "powah:thermo_generator_nitro",
+      "required": false
+    },
+    {
+      "id": "powah:energy_cell_nitro",
+      "required": false
+    },
+    {
+      "id": "powah:ender_cell_nitro",
+      "required": false
+    },
+    {
+      "id": "powah:energizing_rod_nitro",
+      "required": false
+    },
+    {
+      "id": "powah:solar_panel_nitro",
+      "required": false
+    }
+  ]
+}

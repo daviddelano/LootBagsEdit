@@ -1,0 +1,60 @@
+{
+  "values": [
+    {
+      "id": "hbm:block_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_euphemium",
+      "required": false
+    },
+    {
+      "id": "hbm:nugget_euphemium",
+      "required": false
+    },
+    {
+      "id": "hbm:nugget_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_dineutronium",
+      "required": false
+    },
+    {
+      "id": "hbm:wire_dense_dineutronium",
+      "required": false
+    },
+    {
+      "id": "hbm:circuit_controller_quantum",
+      "required": false
+    },
+    {
+      "id": "hbm:circuit_chip_quantum",
+      "required": false
+    },
+    {
+      "id": "hbm:circuit_quantum",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_am241",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_pu239",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_co60",
+      "required": false
+    },
+    {
+      "id": "hbm:nugget_u235",
+      "required": false
+    }
+  ]
+}

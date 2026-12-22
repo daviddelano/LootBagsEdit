@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "powah:reactor_niotic",
+      "required": false
+    },
+    {
+      "id": "powah:reactor_spirited",
+      "required": false
+    },
+    {
+      "id": "powah:thermo_generator_niotic",
+      "required": false
+    },
+    {
+      "id": "powah:thermo_generator_spirited",
+      "required": false
+    },
+    {
+      "id": "powah:energy_cell_spirited",
+      "required": false
+    },
+    {
+      "id": "powah:energizing_rod_spirited",
+      "required": false
+    },
+    {
+      "id": "powah:ender_gate_spirited",
+      "required": false
+    },
+    {
+      "id": "powah:energizing_orb",
+      "required": false
+    }
+  ]
+}

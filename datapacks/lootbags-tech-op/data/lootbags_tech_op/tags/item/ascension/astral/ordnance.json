@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "hbm:bomb_caller_carpet_bombing",
+      "required": false
+    },
+    {
+      "id": "hbm:bomb_caller_vt_stinger_rockets",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_starter_kit",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_prototype",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_boy",
+      "required": false
+    },
+    {
+      "id": "hbm:warhead_generic_large",
+      "required": false
+    }
+  ]
+}

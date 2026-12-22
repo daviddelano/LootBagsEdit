@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "id": "hbm:gun_minigun",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_lasrifle",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_amat_penance",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_amat_subtlety",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_autoshotgun_heretic",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_tau",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_fatman",
+      "required": false
+    },
+    {
+      "id": "hbm:schrabidium_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:starmetal_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:meteorite_sword_fused",
+      "required": false
+    }
+  ]
+}

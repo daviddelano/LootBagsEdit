@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "ae2:item_storage_cell_64k",
+      "required": false
+    },
+    {
+      "id": "ae2:item_storage_cell_256k",
+      "required": false
+    },
+    {
+      "id": "ae2:64k_crafting_storage",
+      "required": false
+    },
+    {
+      "id": "ae2:256k_crafting_storage",
+      "required": false
+    },
+    {
+      "id": "ae2:cell_component_256k",
+      "required": false
+    }
+  ]
+}

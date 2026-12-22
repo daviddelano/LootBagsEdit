@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "hbm:machine_press",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_shredder",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_refinery",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_centrifuge",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_chemical_plant",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_assembly_machine",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_diesel",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_rtg_grey",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_turbinegas",
+      "required": false
+    }
+  ]
+}

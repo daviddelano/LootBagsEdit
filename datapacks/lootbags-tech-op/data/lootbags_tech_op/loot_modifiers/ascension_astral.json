@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "lootbags_ascension:bags/astral"
+    }
+  ],
+  "table": "lootbags_tech_op:ascension/astral"
+}

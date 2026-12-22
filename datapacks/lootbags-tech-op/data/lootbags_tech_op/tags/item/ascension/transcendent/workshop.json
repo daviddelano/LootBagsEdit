@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "hbm:machine_assembly_factory",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_chemical_factory",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_arc_furnace",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_reactor",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_turbine",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_large_turbine",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_missile_assembly",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_radiolysis",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_rotary_furnace",
+      "required": false
+    }
+  ]
+}

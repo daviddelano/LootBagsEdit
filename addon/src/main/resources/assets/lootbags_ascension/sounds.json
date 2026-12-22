@@ -1,0 +1,20 @@
+{
+  "reveal.astral": {
+    "subtitle": "subtitles.lootbags_ascension.reveal.astral",
+    "sounds": [
+      "lootbags_ascension:reveal/astral"
+    ]
+  },
+  "reveal.transcendent": {
+    "subtitle": "subtitles.lootbags_ascension.reveal.transcendent",
+    "sounds": [
+      "lootbags_ascension:reveal/transcendent"
+    ]
+  },
+  "reveal.singularity": {
+    "subtitle": "subtitles.lootbags_ascension.reveal.singularity",
+    "sounds": [
+      "lootbags_ascension:reveal/singularity"
+    ]
+  }
+}

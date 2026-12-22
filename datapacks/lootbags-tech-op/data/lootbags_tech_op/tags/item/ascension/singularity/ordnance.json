@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "id": "hbm:nuke_tsar",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_fleija",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_solinium",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_n2",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_custom",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_advanced_kit",
+      "required": false
+    },
+    {
+      "id": "hbm:warhead_nuclear",
+      "required": false
+    },
+    {
+      "id": "hbm:warhead_mirv",
+      "required": false
+    },
+    {
+      "id": "hbm:bomb_caller_atomic_bomb",
+      "required": false
+    },
+    {
+      "id": "hbm:bomb_caller_carpet_bombing",
+      "required": false
+    }
+  ]
+}

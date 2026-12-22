@@ -1,0 +1,8 @@
+{
+  "values": [
+    {
+      "id": "hbm:ammo_container",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "id": "hbm:block_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:block_titanium",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_tungsten",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_beryllium",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_desh",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_niobium",
+      "required": false
+    },
+    {
+      "id": "hbm:nugget_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:circuit_advanced",
+      "required": false
+    },
+    {
+      "id": "hbm:wire_dense_gold",
+      "required": false
+    },
+    {
+      "id": "hbm:wire_dense_titanium",
+      "required": false
+    }
+  ]
+}

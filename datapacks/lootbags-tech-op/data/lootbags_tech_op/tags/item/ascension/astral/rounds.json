@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "hbm:ammo_standard_bmg50_fmj",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g12_explosive",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_r762_he",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_b75",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_coil_tungsten",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_capacitor",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g26_flare_supply",
+      "required": false
+    },
+    {
+      "id": "hbm:ammo_standard_g26_flare_weapon",
+      "required": false
+    }
+  ]
+}

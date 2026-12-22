@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "hbm:gun_amat",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_bolter",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_coilgun",
+      "required": false
+    },
+    {
+      "id": "hbm:gun_autoshotgun",
+      "required": false
+    },
+    {
+      "id": "hbm:cmb_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:elec_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:meteorite_sword_reforged",
+      "required": false
+    },
+    {
+      "id": "hbm:schrabidium_sword",
+      "required": false
+    }
+  ]
+}

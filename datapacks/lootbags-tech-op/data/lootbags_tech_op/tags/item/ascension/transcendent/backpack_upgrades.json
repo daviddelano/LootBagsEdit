@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "sophisticatedbackpacks:advanced_compacting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:advanced_magnet_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:advanced_feeding_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_4",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:inception_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:everlasting_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:advanced_pump_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:advanced_tool_swapper_upgrade",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:battery_upgrade",
+      "required": false
+    }
+  ]
+}

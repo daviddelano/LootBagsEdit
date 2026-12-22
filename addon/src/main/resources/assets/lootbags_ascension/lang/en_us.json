@@ -1,0 +1,14 @@
+{
+  "tooltip.lootbags_ascension.open": "Use to open one bag and release its contents.",
+  "tooltip.lootbags_ascension.requirements": "Natural drop requires Looting %s and %s Luck.",
+  "tooltip.lootbags_ascension.empty": "This bag has no active loot table.",
+  "message.lootbags_ascension.opened": "%s released %s stacks!",
+  "enchantment.lootbags_ascension.bagbound": "Bagbound",
+  "enchantment.lootbags_ascension.hoarder": "Hoarder",
+  "item.lootbags_ascension.astral_bag": "Astral Loot Bag",
+  "subtitles.lootbags_ascension.reveal.astral": "Astral bag opens",
+  "item.lootbags_ascension.transcendent_bag": "Transcendent Loot Bag",
+  "subtitles.lootbags_ascension.reveal.transcendent": "Transcendent bag opens",
+  "item.lootbags_ascension.singularity_bag": "Singularity Loot Bag",
+  "subtitles.lootbags_ascension.reveal.singularity": "Singularity bag opens"
+}
