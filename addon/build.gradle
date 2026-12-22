@@ -17,9 +17,16 @@ neoForge {
     }
 }
 
+sourceSets {
+    policyTest {
+        compileClasspath += sourceSets.main.output
+        runtimeClasspath += sourceSets.main.output
+    }
+}
+
 tasks.register('checkDropPolicy', JavaExec) {
-    dependsOn testClasses
-    classpath = sourceSets.test.runtimeClasspath
+    dependsOn policyTestClasses
+    classpath = sourceSets.policyTest.runtimeClasspath
     mainClass = 'dev.lootbags.ascension.DropPolicyCheck'
 }
 
