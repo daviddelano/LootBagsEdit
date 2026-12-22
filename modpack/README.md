@@ -18,4 +18,4 @@ Kill XP-dropping mobs and mine ores with the proper tool to earn skill points. T
 
 **Radiation Ward** keeps NTM Next’s Rad-X effect active while unlocked. NTM applies Rad-X’s standard resistance. **Prospector** and **Fortune X** reward Netherite pickaxes with Fortune, Efficiency, and Unbreaking V and X respectively. Mining efficiency bonuses apply passively.
 
-The skill-tree ZIP can also be installed separately in a world that already has the loot datapack and the required mods.
+The [skill-tree ZIP](../downloads/lootbags-overdrive-skills.zip) can also be installed separately in a world that already has the loot datapack and the required mods. Keep it zipped in the world’s `datapacks` folder. If the Overdrive tab is missing, check `/datapack list enabled` after joining that world.

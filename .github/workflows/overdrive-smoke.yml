@@ -44,7 +44,7 @@ jobs:
           cat >> addon/build.gradle <<'GRADLE'
 
           dependencies {
-              runtimeOnly files('smoke-mob-loot-bags.jar', '../downloads/lootbags-ascension-1.0.0.jar')
+              runtimeOnly files('smoke-mob-loot-bags.jar', '../downloads/lootbags-ascension-1.0.1.jar')
           }
 
           neoForge.runs {
