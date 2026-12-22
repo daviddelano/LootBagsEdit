@@ -5,11 +5,13 @@ import java.util.EnumMap;
 import java.util.Map;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvent;
+import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.monster.Enemy;
@@ -25,6 +27,7 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.event.entity.living.LivingDropsEvent;
+import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -38,6 +41,7 @@ public final class Ascension {
     private static final Map<Tier, DeferredHolder<SoundEvent, SoundEvent>> REVEALS = new EnumMap<>(Tier.class);
     private static final ResourceKey<Enchantment> BAGBOUND = enchantment("bagbound");
     private static final ResourceKey<Enchantment> HOARDER = enchantment("hoarder");
+    private static final Identifier RAD_X = Identifier.fromNamespaceAndPath("hbm", "radx");
     private static final Identifier MYTHIC = Identifier.fromNamespaceAndPath("mob_loot_bags", "mythiclootbag");
 
     static {
@@ -53,6 +57,8 @@ public final class Ascension {
         SOUNDS.register(modBus);
         modBus.addListener(Ascension::addCreativeItems);
         NeoForge.EVENT_BUS.addListener(Ascension::dropBags);
+        NeoForge.EVENT_BUS.addListener(RevealEffects::beam);
+        NeoForge.EVENT_BUS.addListener(Ascension::refreshRadiationWard);
     }
 
     static Identifier id(String path) {
@@ -103,6 +109,19 @@ public final class Ascension {
         var drop = new ItemEntity(level, victim.getX(), victim.getY() + 0.35, victim.getZ(), new ItemStack(item, count));
         drop.setDefaultPickUpDelay();
         event.getDrops().add(drop);
+        if (rank > 0) {
+            var name = drop.getItem().getHoverName();
+            killer.sendSystemMessage(Component.translatable("message.lootbags_ascension.dropped", count, name)
+                    .withColor(Tier.values()[rank - 1].color));
+        }
+    }
+
+    private static void refreshRadiationWard(PlayerTickEvent.Post event) {
+        if (event.getEntity() instanceof ServerPlayer player && player.tickCount % 20 == 0
+                && player.getTags().contains("lootbags_overdrive_radward")) {
+            BuiltInRegistries.MOB_EFFECT.get(RAD_X).ifPresent(effect ->
+                    player.addEffect(new MobEffectInstance(effect, 60, 0, true, false, true)));
+        }
     }
 
     private static int level(ServerPlayer player, ServerLevel world, ResourceKey<Enchantment> key) {

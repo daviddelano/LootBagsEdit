@@ -4,7 +4,7 @@ license = "All Rights Reserved"
 
 [[mods]]
 modId = "lootbags_ascension"
-version = "1.0.1"
+version = "1.1.0"
 displayName = "Loot Bags Ascension"
 description = "Three endgame tiers for Mob Loot Bags, unlocked through Looting and Luck."
 

@@ -1,6 +1,5 @@
 {
-  "tooltip.lootbags_ascension.open": "Use to open one bag and release its contents.",
-  "tooltip.lootbags_ascension.requirements": "Natural drop requires Looting %s and %s Luck.",
+  "tooltip.lootbags_ascension.open": "Hold Use to charge the bag. Its loot bursts out for pickup.",
   "tooltip.lootbags_ascension.empty": "This bag has no active loot table.",
   "message.lootbags_ascension.opened": "%s released %s stacks!",
   "enchantment.lootbags_ascension.bagbound": "Bagbound",
@@ -10,5 +9,7 @@
   "item.lootbags_ascension.transcendent_bag": "Transcendent Loot Bag",
   "subtitles.lootbags_ascension.reveal.transcendent": "Transcendent bag opens",
   "item.lootbags_ascension.singularity_bag": "Singularity Loot Bag",
-  "subtitles.lootbags_ascension.reveal.singularity": "Singularity bag opens"
+  "subtitles.lootbags_ascension.reveal.singularity": "Singularity bag opens",
+  "tooltip.lootbags_ascension.crafting": "Craft from four bags of the previous tier. No Luck or Looting needed to open.",
+  "message.lootbags_ascension.dropped": "Ascension drop! %s \u00d7 %s"
 }

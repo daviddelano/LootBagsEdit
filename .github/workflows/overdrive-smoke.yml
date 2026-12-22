@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/overdrive-smoke.yml'
       - 'datapacks/lootbags-overdrive-skills/**'
+      - 'addon/**'
 permissions:
   contents: read
 jobs:
@@ -17,6 +18,10 @@ jobs:
         with:
           distribution: temurin
           java-version: '25'
+      - name: Build the Ascension JAR under test
+        run: |
+          (cd addon && ./gradlew --no-daemon build)
+          cp addon/build/libs/lootbags-ascension-1.1.0.jar addon/smoke-ascension.jar
       - name: Build Mob Loot Bags 2.0 for the integration test
         run: |
           upstream="$RUNNER_TEMP/mob-loot-bags"
@@ -38,13 +43,13 @@ jobs:
             cp -r "$RUNNER_TEMP/puffish/$part/src/main/resources/." addon/src/main/resources/
           done
           sed -i 's/\${version}/0.19.2/g' addon/src/main/resources/META-INF/neoforge.mods.toml
-          cp -r datapacks/lootbags-overdrive-skills/data/. addon/src/main/resources/data/
           cp -r datapacks/lootbags-tech-op/data/. addon/src/main/resources/data/
+          sed -i "/^tasks.named('processResources') {/,\$d" addon/build.gradle
           sed -i 's/lootbags_ascension {/puffish_skills {/' addon/build.gradle
           cat >> addon/build.gradle <<'GRADLE'
 
           dependencies {
-              runtimeOnly files('smoke-mob-loot-bags.jar', '../downloads/lootbags-ascension-1.0.1.jar')
+              runtimeOnly files('smoke-mob-loot-bags.jar', 'smoke-ascension.jar')
           }
 
           neoForge.runs {
@@ -67,4 +72,4 @@ jobs:
           done <<< "$matches"
           grep -E 'Data pack .lootbags_overdrive. loaded successfully' "${RUNNER_TEMP}/overdrive.log"
           grep -F 'lootbags_ascension' "${RUNNER_TEMP}/overdrive.log"
-          ! grep -E 'Error loading registry data|Failed to parse.*(lootbags_ascension|lootbags_tech_op)|Failed to load function lootbags_overdrive:scavenger_kill' "${RUNNER_TEMP}/overdrive.log"
+          ! grep -E 'Error loading registry data|Failed to parse.*(lootbags_ascension|lootbags_tech_op)|Failed to load function lootbags_overdrive:scavenger_kill|Parsing error loading recipe.*lootbags_ascension' "${RUNNER_TEMP}/overdrive.log"

@@ -1,0 +1,73 @@
+{
+  "parent": "lootbags_ascension:item/singularity_bag",
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        10,
+        -24,
+        9
+      ],
+      "translation": [
+        0.2,
+        2.0,
+        0.0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        10,
+        24,
+        -9
+      ],
+      "translation": [
+        -0.2,
+        2.0,
+        0.0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -75,
+        9
+      ],
+      "translation": [
+        0,
+        2.5,
+        0.75
+      ],
+      "scale": [
+        0.615,
+        0.615,
+        0.615
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        75,
+        -9
+      ],
+      "translation": [
+        0,
+        2.5,
+        0.75
+      ],
+      "scale": [
+        0.615,
+        0.615,
+        0.615
+      ]
+    }
+  }
+}

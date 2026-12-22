@@ -1,6 +1,34 @@
 {
   "model": {
-    "type": "minecraft:model",
-    "model": "lootbags_ascension:item/transcendent_bag"
+    "type": "minecraft:condition",
+    "property": "minecraft:using_item",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "lootbags_ascension:item/transcendent_bag"
+    },
+    "on_true": {
+      "type": "minecraft:range_dispatch",
+      "property": "minecraft:use_duration",
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "lootbags_ascension:item/transcendent_bag_charge_0"
+      },
+      "entries": [
+        {
+          "threshold": 10,
+          "model": {
+            "type": "minecraft:model",
+            "model": "lootbags_ascension:item/transcendent_bag_charge_1"
+          }
+        },
+        {
+          "threshold": 20,
+          "model": {
+            "type": "minecraft:model",
+            "model": "lootbags_ascension:item/transcendent_bag_charge_2"
+          }
+        }
+      ]
+    }
   }
 }

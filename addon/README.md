@@ -1,6 +1,6 @@
 # Loot Bags Ascension
 
-A Java 25 addon for **Minecraft 26.2**, **NeoForge 26.2.0.95 or newer in the 26.2 series**, and **Mob Loot Bags 2.0**. Download the [compiled addon JAR](../downloads/lootbags-ascension-1.0.1.jar) and install it on the client and server alongside Mob Loot Bags. Install the updated Loot Bags Tech OP datapack in the world to enable the modded rewards. The addon supplies its vanilla loot tables, item art, and sounds itself.
+A Java 25 addon for **Minecraft 26.2**, **NeoForge 26.2.0.95 or newer in the 26.2 series**, and **Mob Loot Bags 2.0**. Download the [compiled addon JAR](../downloads/lootbags-ascension-1.1.0.jar) and install it on the client and server alongside Mob Loot Bags. Install the updated Loot Bags Tech OP datapack in the world to enable the modded rewards. The addon supplies its vanilla loot tables, item art, and sounds itself.
 
 | New tier | Minimum Looting | Minimum Luck | Base chance per eligible hostile kill | Enchanted gear |
 | --- | ---: | ---: | ---: | ---: |
@@ -12,7 +12,11 @@ Each kill can naturally award at most one tier. Higher-tier chances are evaluate
 
 **Bagbound I** guarantees at least a Mythic bag on each eligible kill. Levels II, III, and IV target Astral, Transcendent, and Singularity respectively. When a player falls short of the target’s Luck or Looting requirement, the guarantee uses the highest eligible tier. **Hoarder I–III** adds one to three copies of the awarded bag. Ascension swords can drop with both enchantments and the required Looting already applied.
 
-Open the new bag in your hand to receive its loot, see its particle burst, and hear its tier’s reveal. Excess loot drops at your feet. The three tiers have original cyan, gold, and violet bag textures and distinct synthesized reveal sounds.
+Craft four Mythic bags into one Astral bag, four Astral into one Transcendent, and four Transcendent into one Singularity. Use a 2×2 square in the inventory or crafting table. Looting and Luck apply to natural drops. Anyone can craft and open the bags.
+
+Hold Use to open one bag. The bag changes pose as it charges, and releasing Use early cancels the opening. When it bursts, all rewards launch as item entities and can be picked up. Loose Ascension bags display a tier-colored loot beam, and the credited player gets a chat notice on a mob drop.
+
+Pufferfish’s Skills 0.19.2 loads **Loot Bags Overdrive** directly from Ascension when both mods are installed. An existing standalone Overdrive datapack can be disabled after upgrading. The category ID and skill IDs stay the same. NTM Next is optional. When present, the Radiation Ward skill keeps Rad-X active.
 
 Singularity guarantees a full enchanted Netherite armor set, sword, pickaxe, and elytra. With the companion datapack, each installed tech mod gets a kit in addition to its oversized random pools. Kits include ME Controllers, Drives, 256k storage, cable and quantum networking parts for AE2, Nitro reactors and distribution for Powah, NTM Next processing machinery and rare materials, Netherite Backpacks and upgrades, and Crystal or Obsidian Chests.
 

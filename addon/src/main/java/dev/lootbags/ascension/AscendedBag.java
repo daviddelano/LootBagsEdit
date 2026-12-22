@@ -2,19 +2,18 @@ package dev.lootbags.ascension;
 
 import dev.lootbags.ascension.DropPolicy.Tier;
 import java.util.function.Consumer;
-import net.minecraft.core.particles.DustParticleOptions;
-import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.ItemUseAnimation;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.component.TooltipDisplay;
 import net.minecraft.world.level.Level;
@@ -33,6 +32,10 @@ final class AscendedBag extends Item {
         tableKey = ResourceKey.create(Registries.LOOT_TABLE, Ascension.id("bags/" + tier.id));
     }
 
+    Tier tier() {
+        return tier;
+    }
+
     @Override
     public Component getName(ItemStack stack) {
         return super.getName(stack).copy().withColor(tier.color);
@@ -47,46 +50,61 @@ final class AscendedBag extends Item {
     public void appendHoverText(ItemStack stack, TooltipContext context, TooltipDisplay display,
                                 Consumer<Component> tooltip, TooltipFlag flag) {
         tooltip.accept(Component.translatable("tooltip.lootbags_ascension.open"));
-        tooltip.accept(Component.translatable("tooltip.lootbags_ascension.requirements",
-                tier.requiredLooting, tier.requiredLuck).withColor(tier.color));
+        tooltip.accept(Component.translatable("tooltip.lootbags_ascension.crafting").withColor(tier.color));
     }
 
     @Override
     public InteractionResult use(Level level, Player player, InteractionHand hand) {
-        if (!(level instanceof ServerLevel world) || !(player instanceof ServerPlayer receiver)) {
-            return InteractionResult.SUCCESS;
+        player.startUsingItem(hand);
+        return InteractionResult.CONSUME;
+    }
+
+    @Override
+    public int getUseDuration(ItemStack stack, LivingEntity user) {
+        return 24 + 6 * tier.ordinal();
+    }
+
+    @Override
+    public ItemUseAnimation getUseAnimation(ItemStack stack) {
+        return ItemUseAnimation.BOW;
+    }
+
+    @Override
+    public void onUseTick(Level level, LivingEntity user, ItemStack stack, int remaining) {
+        if (level instanceof ServerLevel world && remaining % 2 == 0) {
+            int duration = getUseDuration(stack, user);
+            RevealEffects.charge(world, user, tier, duration - remaining, duration);
         }
-        var origin = receiver.position();
+    }
+
+    @Override
+    public ItemStack finishUsingItem(ItemStack stack, Level level, LivingEntity user) {
+        if (!(level instanceof ServerLevel world) || !(user instanceof ServerPlayer player)) {
+            return stack;
+        }
+        var origin = player.position();
         var table = world.getServer().reloadableRegistries().getLootTable(tableKey);
         var params = new LootParams.Builder(world)
                 .withParameter(LootContextParams.ORIGIN, origin)
-                .withParameter(LootContextParams.THIS_ENTITY, receiver)
-                .withLuck(receiver.getLuck())
+                .withParameter(LootContextParams.THIS_ENTITY, player)
+                .withLuck(player.getLuck())
                 .create(LootContextParamSets.CHEST);
         var loot = table.getRandomItems(params);
         if (loot.isEmpty()) {
-            receiver.sendOverlayMessage(Component.translatable("tooltip.lootbags_ascension.empty"));
-            return InteractionResult.FAIL;
+            player.sendOverlayMessage(Component.translatable("tooltip.lootbags_ascension.empty"));
+            return stack;
         }
 
-        var bag = receiver.getItemInHand(hand);
-        if (!receiver.getAbilities().instabuild) {
-            bag.shrink(1);
+        int scattered = RevealEffects.scatter(world, origin.add(0, 0.9, 0), loot);
+        if (scattered == 0) {
+            return stack;
         }
-        for (ItemStack reward : loot) {
-            receiver.getInventory().add(reward);
-            if (!reward.isEmpty()) {
-                receiver.drop(reward, false);
-            }
+        if (!player.getAbilities().instabuild) {
+            stack.shrink(1);
         }
-        int intensity = 14 + 14 * tier.ordinal();
-        world.sendParticles(new DustParticleOptions(tier.color, 1.5F),
-                origin.x, origin.y + 1, origin.z, intensity * 2, 0.65, 0.6, 0.65, 0.08);
-        world.sendParticles(ParticleTypes.END_ROD,
-                origin.x, origin.y + 1, origin.z, intensity, 0.7, 0.6, 0.7, 0.16);
-        world.playSound(null, origin.x, origin.y, origin.z, Ascension.reveal(tier), SoundSource.PLAYERS, 0.95F, 1.0F);
-        receiver.sendOverlayMessage(Component.translatable("message.lootbags_ascension.opened",
-                Component.translatable("item.lootbags_ascension." + tier.id + "_bag"), loot.size()).withColor(tier.color));
-        return InteractionResult.SUCCESS;
+        RevealEffects.burst(world, origin, tier);
+        player.sendOverlayMessage(Component.translatable("message.lootbags_ascension.opened",
+                Component.translatable("item.lootbags_ascension." + tier.id + "_bag"), scattered).withColor(tier.color));
+        return stack;
     }
 }

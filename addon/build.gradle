@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'dev.lootbags'
-version = '1.0.1'
+version = '1.1.0'
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
@@ -32,4 +32,12 @@ tasks.register('checkDropPolicy', JavaExec) {
 
 tasks.named('check') {
     dependsOn checkDropPolicy
+}
+
+tasks.named('processResources') {
+    from('../datapacks/lootbags-overdrive-skills') {
+        include 'data/lootbags_overdrive/**'
+        // The addon handles Rad-X in Java so NTM Next is optional.
+        exclude 'data/lootbags_overdrive/function/refresh_radward.mcfunction'
+    }
 }
