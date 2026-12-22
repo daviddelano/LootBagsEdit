@@ -69,7 +69,7 @@ final class RevealEffects {
             double y = center.y + i * 0.18;
             world.sendParticles(dust, center.x, y, center.z, 1, 0.12, 0.1, 0.12, 0.01);
         }
-        world.sendParticles(ParticleTypes.FLASH, center.x, center.y, center.z, 1, 0, 0, 0, 0);
+        world.sendParticles(ParticleTypes.EXPLOSION, center.x, center.y, center.z, 1, 0, 0, 0, 0);
         world.sendParticles(ParticleTypes.FIREWORK, center.x, center.y, center.z,
                 30 + rank * 20, 0.6, 0.7, 0.6, 0.22);
         world.sendParticles(ParticleTypes.END_ROD, center.x, center.y, center.z,

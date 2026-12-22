@@ -118,7 +118,7 @@ public final class Ascension {
 
     private static void refreshRadiationWard(PlayerTickEvent.Post event) {
         if (event.getEntity() instanceof ServerPlayer player && player.tickCount % 20 == 0
-                && player.getTags().contains("lootbags_overdrive_radward")) {
+                && player.entityTags().contains("lootbags_overdrive_radward")) {
             BuiltInRegistries.MOB_EFFECT.get(RAD_X).ifPresent(effect ->
                     player.addEffect(new MobEffectInstance(effect, 60, 0, true, false, true)));
         }

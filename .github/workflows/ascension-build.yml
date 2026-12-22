@@ -27,7 +27,7 @@ jobs:
             cat "$RUNNER_TEMP/ascension-build.log"
             while IFS= read -r line; do
               printf '::error title=Ascension build::%s\n' "${line//%/%25}"
-            done < <(tail -60 "$RUNNER_TEMP/ascension-build.log" | awk 'NF && count++ < 25')
+            done < <(grep -E "error:|symbol:|What went wrong|Could not|^> " "$RUNNER_TEMP/ascension-build.log" | head -9)
             exit 1
           fi
           cat "$RUNNER_TEMP/ascension-build.log"

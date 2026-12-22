@@ -18,7 +18,13 @@ jobs:
       - name: Build and check the JAR
         run: |
           set -euo pipefail
-          (cd addon && ./gradlew --no-daemon build)
+          if ! (cd addon && ./gradlew --no-daemon build) > "$RUNNER_TEMP/build.log" 2>&1; then
+            cat "$RUNNER_TEMP/build.log"
+            grep -E 'error:|symbol:|What went wrong|Could not|^> ' "$RUNNER_TEMP/build.log" | head -9 |
+              while IFS= read -r line; do printf '::error::%s\n' "${line//%/%25}"; done
+            exit 1
+          fi
+          cat "$RUNNER_TEMP/build.log"
           python3 - <<'PY'
           import json
           from zipfile import ZipFile
