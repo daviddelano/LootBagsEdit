@@ -73,4 +73,4 @@ jobs:
           done <<< "$matches"
           grep -E 'Data pack .lootbags_overdrive. loaded successfully' "${RUNNER_TEMP}/overdrive.log"
           grep -F 'lootbags_ascension' "${RUNNER_TEMP}/overdrive.log"
-          ! grep -E 'Error loading registry data|Failed to parse.*(lootbags_ascension|lootbags_tech_op)|Failed to load function lootbags_overdrive:scavenger_kill|Parsing error loading recipe.*lootbags_ascension|.*ERROR.*lootbags_tech_op:ascension/soyuz_fuel' "${RUNNER_TEMP}/overdrive.log"
+          ! grep -E 'Error loading registry data|(Failed to parse|Couldn.t parse data file).*(lootbags_ascension|lootbags_tech_op)|Failed to load function lootbags_overdrive:scavenger_kill|Parsing error loading recipe.*lootbags_ascension|.*ERROR.*lootbags_tech_op:ascension/soyuz_fuel' "${RUNNER_TEMP}/overdrive.log"

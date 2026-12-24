@@ -12,7 +12,7 @@ enum SupplyKit {
     NTM_WORKSHOP("hbm", 0xB9AC7C),
     NTM_INDUSTRIAL("hbm", 0xE3A369),
     NTM_PRECISION("hbm", 0xEDBB55),
-    NTM_ORBITAL("hbm", 0x9AE6E8),
+    NTM_ORBITAL("hbm", 0x9AE6E8, true),
     NTM_ISOTOPES_NATURAL("hbm", 0xBDDD60, true),
     NTM_ISOTOPES_REACTOR("hbm", 0x9DDC54, true),
     NTM_ISOTOPES_TRANSURANIC("hbm", 0x7CF879, true),

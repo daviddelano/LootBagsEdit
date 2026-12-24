@@ -37,12 +37,11 @@ jobs:
               for folder in ('loot_table/kits', 'loot_table/kit_drops', 'loot_modifiers'):
                   assert sum(name.startswith(f'data/lootbags_ascension/{folder}/') and
                              name.endswith('.json') for name in names) == 23, folder
-              global_modifiers = json.loads(jar.read('data/neoforge/loot_modifiers/global_loot_modifiers.json'))
-              assert not global_modifiers['replace']
-              assert set(global_modifiers['entries']) == {
-                  'lootbags_ascension:' + name.rsplit('/', 1)[1].removesuffix('.json')
-                  for name in names if name.startswith('data/lootbags_ascension/loot_modifiers/') and name.endswith('.json')
-              }
+              for name in names:
+                  if name.startswith('data/lootbags_ascension/loot_modifiers/') and name.endswith('.json'):
+                      modifier = json.loads(jar.read(name))
+                      namespace, table = modifier['table'].split(':')
+                      assert f'data/{namespace}/loot_table/{table}.json' in names
               for tier in ('astral', 'transcendent', 'singularity'):
                   assert f'assets/lootbags_ascension/textures/item/{tier}_bag.png' in names
           PY
