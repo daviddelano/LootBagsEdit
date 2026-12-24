@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hbm"
+    }
+  ],
+  "type": "neoforge:add_table",
+  "table": "lootbags_ascension:kit_drops/ntm_transcendent",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "lootbags_ascension:bags/transcendent"
+        }
+      ]
+    }
+  ]
+}

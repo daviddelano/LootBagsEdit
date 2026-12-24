@@ -1,0 +1,72 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hbm"
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_ntm_orbital"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_ntm_fluids_orbital"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_ntm_isotopes_exotic"
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 3
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_ntm_orbital",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_ntm_precision",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_ntm_fluids_cooling",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_ntm_isotopes_transuranic",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_ntm_isotopes_exotic",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

@@ -17,10 +17,7 @@ import net.minecraft.world.item.ItemUseAnimation;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.component.TooltipDisplay;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.storage.loot.LootParams;
 import net.minecraft.world.level.storage.loot.LootTable;
-import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
-import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
 
 final class AscendedBag extends Item {
     private final Tier tier;
@@ -83,13 +80,7 @@ final class AscendedBag extends Item {
             return stack;
         }
         var origin = player.position();
-        var table = world.getServer().reloadableRegistries().getLootTable(tableKey);
-        var params = new LootParams.Builder(world)
-                .withParameter(LootContextParams.ORIGIN, origin)
-                .withParameter(LootContextParams.THIS_ENTITY, player)
-                .withLuck(player.getLuck())
-                .create(LootContextParamSets.CHEST);
-        var loot = table.getRandomItems(params);
+        var loot = LootContents.roll(world, player, tableKey);
         if (loot.isEmpty()) {
             player.sendOverlayMessage(Component.translatable("tooltip.lootbags_ascension.empty"));
             return stack;

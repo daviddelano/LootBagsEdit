@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_vanilla_endgame"
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 4,
+        "max": 5
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_vanilla_foundry",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_vanilla_diamond",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_vanilla_endgame",
+          "weight": 4
+        }
+      ]
+    }
+  ]
+}

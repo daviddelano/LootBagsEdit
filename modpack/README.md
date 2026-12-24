@@ -21,3 +21,5 @@ Kill XP-dropping mobs and mine ores with the proper tool to earn skill points. T
 Ascension 1.1.0 or later bundles this tree automatically when Pufferfish’s Skills is installed. The category and perk IDs are shared with the standalone pack. If you already use Ascension 1.1.0 or later, the loot datapack is the only additional pack you need.
 
 The [skill-tree ZIP](../downloads/lootbags-overdrive-skills.zip) can also be installed separately in a world that already has the loot datapack and the required mods. Keep it zipped in the world’s `datapacks` folder. If the Overdrive tab is missing, check `/datapack list enabled` after joining that world.
+
+With Ascension 1.3.0 or later, run `/overdrive` after joining a world. The command opens the Skills screen when the category is loaded and reports when Pufferfish’s Skills or the category is missing.

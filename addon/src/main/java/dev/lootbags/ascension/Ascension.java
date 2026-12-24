@@ -38,6 +38,7 @@ public final class Ascension {
     private static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(ID);
     private static final DeferredRegister<SoundEvent> SOUNDS = DeferredRegister.create(Registries.SOUND_EVENT, ID);
     private static final Map<Tier, DeferredItem<AscendedBag>> BAGS = new EnumMap<>(Tier.class);
+    private static final Map<SupplyKit, DeferredItem<SupplyKitItem>> KITS = new EnumMap<>(SupplyKit.class);
     private static final Map<Tier, DeferredHolder<SoundEvent, SoundEvent>> REVEALS = new EnumMap<>(Tier.class);
     private static final ResourceKey<Enchantment> BAGBOUND = enchantment("bagbound");
     private static final ResourceKey<Enchantment> HOARDER = enchantment("hoarder");
@@ -50,6 +51,10 @@ public final class Ascension {
                     properties -> properties.stacksTo(16)));
             REVEALS.put(tier, SOUNDS.register("reveal." + tier.id, SoundEvent::createVariableRangeEvent));
         }
+        for (SupplyKit kit : SupplyKit.values()) {
+            KITS.put(kit, ITEMS.registerItem(kit.id, properties -> new SupplyKitItem(properties, kit),
+                    properties -> properties.stacksTo(16)));
+        }
     }
 
     public Ascension(IEventBus modBus) {
@@ -59,6 +64,7 @@ public final class Ascension {
         NeoForge.EVENT_BUS.addListener(Ascension::dropBags);
         NeoForge.EVENT_BUS.addListener(RevealEffects::beam);
         NeoForge.EVENT_BUS.addListener(Ascension::refreshRadiationWard);
+        NeoForge.EVENT_BUS.addListener(OverdriveCommand::register);
     }
 
     static Identifier id(String path) {
@@ -77,6 +83,11 @@ public final class Ascension {
         if (event.getTabKey().equals(CreativeModeTabs.TOOLS_AND_UTILITIES)) {
             for (Tier tier : Tier.values()) {
                 event.accept(new ItemStack(BAGS.get(tier).get()));
+            }
+            for (SupplyKit kit : SupplyKit.values()) {
+                if (kit.isAvailable()) {
+                    event.accept(new ItemStack(KITS.get(kit).get()));
+                }
             }
         }
     }

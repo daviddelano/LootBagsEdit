@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_vanilla_workshop",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_vanilla_foundry",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_vanilla_diamond",
+          "weight": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hbm"
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_ntm_workshop",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_ntm_industrial",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_ntm_fluids_fuel",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_ntm_fluids_process",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_ntm_isotopes_natural",
+          "weight": 2
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.75
+        }
+      ]
+    }
+  ]
+}

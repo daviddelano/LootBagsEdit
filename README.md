@@ -1,6 +1,6 @@
 # Loot Bags Tech OP
 
-For Minecraft 26.2 on NeoForge with Mob Loot Bags 2.0. Rewards use weighted pools, and material rolls give random quantities. Compared with the previous version, Common through Rare get **two more rolls**, and Epic through Mythic get **three more**. Common through Legendary keep their normal rewards, roll their original base table again, and get an extra vanilla supply stack. Mythic uses one combined pool of **7–12 stacks** per bag.
+For Minecraft 26.2 on NeoForge with Mob Loot Bags 2.0. Rewards use weighted pools, and material rolls give random quantities. Compared with the previous version, Common through Rare get **two more rolls**, and Epic through Mythic get **three more**. Common through Legendary keep their normal rewards, roll their original base table again, and get an extra vanilla supply stack. Mythic uses one combined Tech OP pool of **7–12 stacks** per bag. Ascension can add openable supply kits to those rewards.
 
 | Tier | Highlights |
 | --- | --- |
@@ -11,7 +11,7 @@ For Minecraft 26.2 on NeoForge with Mob Loot Bags 2.0. Rewards use weighted pool
 | Legendary | Heavy weapons and high-tier ammo, airstrikes, nuclear equipment and parts, 64k cells, and level V enchanted gear |
 | Mythic | Endgame NTM weapons, advanced ammo and nukes, rare isotopes and metals, AE2 256k cells, Nitro generators, and level X enchanted gear |
 
-The six tiers cover 70 NTM Next gun entries and 24 swords. The loot pool includes native Supply and Weapon Airdrop flares when NTM Next is installed. With Ascension 1.2.0, fire the native Supply Airdrop flare with the NTM flare gun to call a crate of working machines.
+The six tiers cover 70 NTM Next gun entries and 24 swords. The loot pool includes native Supply and Weapon Airdrop flares when NTM Next is installed. With Ascension 1.2.0 or later, fire the native Supply Airdrop flare with the NTM flare gun to call a crate of working machines.
 
 NTM building pools include concrete color variants, slabs, stairs, industrial trim, reinforced glass and ducrete, and steel beams. Transcendent and Singularity can roll orbital hardware. Singularity supplies a Soyuz launch pad, rocket, Asteroid Mining Ship, Satellite ID-Chip, cargo landing pad, and drums of jet fuel and oxygen. The launch pad still needs power.
 

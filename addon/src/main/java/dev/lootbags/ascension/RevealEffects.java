@@ -79,6 +79,15 @@ final class RevealEffects {
         world.playSound(null, origin.x, origin.y, origin.z, Ascension.reveal(tier), SoundSource.PLAYERS, 1.0F, 1.0F);
     }
 
+    static void kitBurst(ServerLevel world, Vec3 origin, int color) {
+        Vec3 center = origin.add(0, 0.75, 0);
+        var dust = new DustParticleOptions(color, 1.0F);
+        ring(world, dust, center, 1.1, 0, 20);
+        world.sendParticles(ParticleTypes.FIREWORK, center.x, center.y, center.z, 24, 0.35, 0.5, 0.35, 0.15);
+        world.playSound(null, origin.x, origin.y, origin.z, SoundEvents.AMETHYST_BLOCK_CHIME,
+                SoundSource.PLAYERS, 0.8F, 0.75F);
+    }
+
     static void beam(EntityTickEvent.Post event) {
         if (!(event.getEntity() instanceof ItemEntity entity)
                 || !entity.level().isClientSide()

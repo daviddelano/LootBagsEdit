@@ -1,0 +1,41 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "powah"
+    }
+  ],
+  "type": "neoforge:add_table",
+  "table": "lootbags_ascension:kit_drops/powah_base",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mob_loot_bags:bags/common"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mob_loot_bags:bags/common/the_nether"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mob_loot_bags:bags/common/the_end"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mob_loot_bags:bags/uncommon"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mob_loot_bags:bags/uncommon/the_nether"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mob_loot_bags:bags/uncommon/the_end"
+        }
+      ]
+    }
+  ]
+}

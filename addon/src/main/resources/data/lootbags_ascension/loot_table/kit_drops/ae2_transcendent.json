@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ae2"
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_ae2_starter",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_ae2_expansion",
+          "weight": 3
+        }
+      ]
+    }
+  ]
+}

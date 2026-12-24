@@ -1,0 +1,91 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hbm"
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 4,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hbm:fluid_barrel",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "hbm:fluid_content": {
+                  "type": "hbm:diesel",
+                  "amount": 16000
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 3,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hbm:fluid_barrel",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "hbm:fluid_content": {
+                  "type": "hbm:naphtha",
+                  "amount": 16000
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 3,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hbm:fluid_barrel",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "hbm:fluid_content": {
+                  "type": "hbm:sulfuric_acid",
+                  "amount": 16000
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 3,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hbm:fluid_barrel",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "hbm:fluid_content": {
+                  "type": "hbm:lubricant",
+                  "amount": 16000
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

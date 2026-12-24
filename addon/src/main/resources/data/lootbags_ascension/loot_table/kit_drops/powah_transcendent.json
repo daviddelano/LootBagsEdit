@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "powah"
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_powah_hardened",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lootbags_ascension:kit_powah_spirited",
+          "weight": 8
+        }
+      ]
+    }
+  ]
+}

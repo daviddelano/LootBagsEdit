@@ -4,8 +4,8 @@
     {
       "rolls": {
         "type": "minecraft:uniform",
-        "min": 13,
-        "max": 18
+        "min": 22,
+        "max": 30
       },
       "entries": [
         {
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "rolls": 4,
+      "rolls": 6,
       "entries": [
         {
           "type": "minecraft:item",

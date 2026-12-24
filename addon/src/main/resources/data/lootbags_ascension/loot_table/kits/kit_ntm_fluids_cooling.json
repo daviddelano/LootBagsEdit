@@ -1,0 +1,91 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hbm"
+    }
+  ],
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 6,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hbm:fluid_barrel",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "hbm:fluid_content": {
+                  "type": "hbm:coolant",
+                  "amount": 16000
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 3,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hbm:fluid_barrel",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "hbm:fluid_content": {
+                  "type": "hbm:cryogel",
+                  "amount": 16000
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 3,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hbm:fluid_barrel",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "hbm:fluid_content": {
+                  "type": "minecraft:water",
+                  "amount": 16000
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 3,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hbm:fluid_barrel",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "hbm:fluid_content": {
+                  "type": "hbm:diesel",
+                  "amount": 16000
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
